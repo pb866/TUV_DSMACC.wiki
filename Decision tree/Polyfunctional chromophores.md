@@ -29,7 +29,7 @@ chromophore type are applied. All _j_ values are accumulated in an overall _j_ v
 for this photolysis reaction. Only chromophores in the top box in the schematic below
 determine the products of the current reaction. All other chromophores only increase the overall _j_ value.
 
-For details of the protocol rules of the various chromophore classes go [back to main page](https://bitbucket.org/pb866/kpp/wiki/Decision%20tree) and navigate to each class.
+For details of the protocol rules of the various chromophore classes go [back to main page](https://github.com/pb866/KPP/wiki/Decision%20tree) and navigate to each class.
 
 ![Ranks of polyfunctional chromophore compounds](https://bytebucket.org/pb866/kpp/raw/42b0c78e92e10af8335142781397c0bb5bb3e5b2/Manual/tabchrom.jpg?token=50c5fa3ae178b62541eeff987b7406ccf5674fe7)
 ![Protocol rules for compounds with polyfunctional chromophores](https://bytebucket.org/pb866/kpp/raw/42b0c78e92e10af8335142781397c0bb5bb3e5b2/Manual/POLY.jpg?token=cb0f2b397614492f2892dccc51fc85cac795cc96)

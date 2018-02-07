@@ -5,10 +5,10 @@ one aldehyde group and additional non-chromophoric substituents. Additional phot
 of compounds with a carbonyl group is found for:
 
 
-- [Mono-ketones](https://bitbucket.org/pb866/kpp/wiki/Decision%20tree/Mono-ketones)
-- [Di- and polycarbonyls](https://bitbucket.org/pb866/kpp/wiki/Decision%20tree/Polycarbonyls)
-- [Compounds with polyfunctional chromophores](https://bitbucket.org/pb866/kpp/wiki/Decision%20tree/Polyfunctional%20chromophores)
+- [Mono-ketones](https://github.com/pb866/KPP/wiki/Decision%20tree/Mono-ketones)
+- [Di- and polycarbonyls](https://github.com/pb866/KPP/wiki/Decision%20tree/Polycarbonyls)
+- [Compounds with polyfunctional chromophores](https://github.com/pb866/KPP/wiki/Decision%20tree/Polyfunctional%20chromophores)
 
-Klick the links above or [return to the main page](https://bitbucket.org/pb866/kpp/wiki/Decision%20tree) for additional decision trees of further chromophores.
+Klick the links above or [return to the main page](https://github.com/pb866/KPP/wiki/Decision%20tree) for additional decision trees of further chromophores.
 
 ![Aldehyde Decision Tree](https://bytebucket.org/pb866/kpp/raw/72367f1e0f5c74483fef1cbab90caa22b82fb670/Manual/ALD.jpg?token=903356089ba72a2df6b1e5447992fb38d203c4bc)
