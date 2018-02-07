@@ -16,4 +16,5 @@ For links between the new MCM/GECKO-A _j_ values and the TUV 5.2.1 reaction numb
 The figure below shows an overview of the general programme structure of the protocol workflow, while the decision trees of the individual chromophore classes are detailed on separate Wiki pages.
 
 
-![General decision tree of the photolysis protocol](https://bytebucket.org/pb866/kpp/raw/42b0c78e92e10af8335142781397c0bb5bb3e5b2/Manual/Overview.jpg?token=20aa82e2db9e722dc2293b09214d2b1f47a997cb)
+![General decision tree of the photolysis protocol](https://raw.githubusercontent.com/pb866/KPP/master/Manual/Overview.jpg?token=AWAzo7tlxW_3u1XMFmQggIGT8GYC3EvLks5ahEKwwA%3D%3D)
+[Back to top](#mcmgecko-a-photolysis-protocol-decision-tree)
