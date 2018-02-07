@@ -11,4 +11,6 @@ of compounds with a carbonyl group is found for:
 
 Klick the links above or [return to the main page](https://github.com/pb866/KPP/wiki/Decision%20tree) for additional decision trees of further chromophores.
 
-![Aldehyde Decision Tree](https://bytebucket.org/pb866/kpp/raw/72367f1e0f5c74483fef1cbab90caa22b82fb670/Manual/ALD.jpg?token=903356089ba72a2df6b1e5447992fb38d203c4bc)
+![Aldehyde Decision Tree](https://raw.githubusercontent.com/pb866/KPP/master/Manual/ALD.jpg?token=AWAzo1dx4QcUk1HOEkak2eIgcC3pL1Llks5ahEPfwA%3D%3D)
+
+[Back to top](Mono-aldehydes)
