@@ -17,4 +17,4 @@ The figure below shows an overview of the general programme structure of the pro
 
 
 ![General decision tree of the photolysis protocol](https://raw.githubusercontent.com/pb866/KPP/master/Manual/Overview.jpg?token=AWAzo7tlxW_3u1XMFmQggIGT8GYC3EvLks5ahEKwwA%3D%3D)
-[Back to top](#mcmgecko-a-photolysis-protocol-decision-tree)
+[Back to top](Decision%20tree)
