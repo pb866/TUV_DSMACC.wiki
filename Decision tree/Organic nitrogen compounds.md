@@ -20,11 +20,11 @@ main channel is treated for simplicity and due to the high uncertainties in the
 minor channel. For polyfunctionals with only carbonyl, ketene, and nitro groups,
 products are determined by the nitro group. In these cases, the main channel is
 described with an overall _j_ value of _J(4020)_ and the respective _j_ values
-for the other chromophores (see also the [wiki page for compounds with polyfunctional chromophores](https://github.com/pb866/KPP/wiki/Decision%20tree/Polyfunctional%20chromophores)). For all other polyfunctionals, the unscaled _J(4021)_ plus the respective _j_
+for the other chromophores (see also the [wiki page for compounds with polyfunctional chromophores](https://github.com/pb866/KPP/wiki/Polyfunctional%20chromophores)). For all other polyfunctionals, the unscaled _J(4021)_ plus the respective _j_
 values from the other chromophores is used and photolysis products are determined by another chromophore.
 
 For more details on protocol rules for organic nitrogen compounds  with polyfunctional
-chromophores, see [here](https://github.com/pb866/KPP/wiki/Decision%20tree/Polyfunctional%20chromophores)
+chromophores, see [here](https://github.com/pb866/KPP/wiki/Polyfunctional%20chromophores)
 or return to [the main page](https://github.com/pb866/KPP/wiki/Decision%20tree)
 for rules of compounds with different chromophore types.
 
