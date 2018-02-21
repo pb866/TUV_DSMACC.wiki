@@ -31,7 +31,7 @@ determine the products of the current reaction. All other chromophores only incr
 
 For details of the protocol rules of the various chromophore classes go [back to main page](https://github.com/pb866/KPP/wiki/Decision%20tree) and navigate to each class.
 
-![Ranks of polyfunctional chromophore compounds](https://raw.githubusercontent.com/pb866/KPP/master/Manual/tabchrom.jpg?token=AWAzo88n6QTCS18lSzbtFy41yMNFJo7bks5ahEdEwA%3D%3D)
-![Protocol rules for compounds with polyfunctional chromophores](https://raw.githubusercontent.com/pb866/KPP/master/Manual/POLY.jpg?token=AWAzo17nOPea0jtnUmBfxQXAESXf31eeks5ahEdewA%3D%3D)
+![Ranks of polyfunctional chromophore compounds](https://raw.githubusercontent.com/pb866/KPP/master/Manual/tabchrom.jpg?token=AWAzo-8nSIXqXRPlAGpNI_yxZNUyCahFks5alshswA%3D%3D)
+![Protocol rules for compounds with polyfunctional chromophores](https://raw.githubusercontent.com/pb866/KPP/master/Manual/POLY.jpg?token=AWAzo4kLWhDoVMR09cq0i6AmjLZh_ye0ks5alsg3wA%3D%3D)
 
 [Back to top](Polyfunctional%20chromophores)
