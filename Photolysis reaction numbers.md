@@ -20,7 +20,7 @@ protocol, in TUV 5.2.1 as well as in DSMACC for the following compound classes:
 - [Branched alkyl nitrates](#branched-alkyl-nitrates)
 - [Substituted alkyl nitrates](#substituted-alkyl-nitrates)
 - [Further nitrogen compounds](#further-nitrogen-compounds)
-- [Alkyl dinitrates](#saturated-alkyl-dinitrates)
+- [Alkyl dinitrates](#alkyl-dinitrates)
 - [Alkyl hydroperoxides](#alkyl-hydroperoxides)
 - [Criegee intermediates](#criegee-intermediates)
 - [Polyfunctionals](#polyfunctional-chromophores)
