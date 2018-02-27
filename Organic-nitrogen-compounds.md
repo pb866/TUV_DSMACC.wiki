@@ -33,10 +33,10 @@ Nitrogen compound class | _j_ value
 ------------------------|------------------------
 Alkyl nitrates          | see schematic  below
 Nitrocompounds          | _J(4020)_ (main)
-                        | _J(4021)_ (polyfunctionals and minor scaled by 0.08)
+|                       | _J(4021)_ (polyfunctionals and minor scaled by 0.08)
 Alkyl pernitrates       | _J(4022)_
 PANs                    | _J(4027)_ (NO2 channel)
-                        | _J(4028)_ (NO3 channel)
+|                       | _J(4028)_ (NO3 channel)
 
 ![Alkyl Nitrate Decision Tree](https://raw.githubusercontent.com/pb866/KPP/master/Manual/NIT.jpg?token=AWAzo3iXb7dO1jKiWskfUSZVCLaIhsZtks5alsfEwA%3D%3D)
 
