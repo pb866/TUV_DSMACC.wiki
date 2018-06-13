@@ -1,7 +1,7 @@
 # Photolysis reaction numbers in different model frameworks
 
 The tables below specify the links between reaction numbers used in the MCM/GECKO-A
-protocol, in TUV 5.2.1 as well as in DSMACC for the following compound classes:
+protocol, in TUV 5.2.x for the following compound classes:
 
 - [Inorganics](#inorganic-species)
 - [n-Aldehydes](#linear-aldehydes)
@@ -10,10 +10,10 @@ protocol, in TUV 5.2.1 as well as in DSMACC for the following compound classes:
 - [Substituted aldehydes](#substituted-aldehydes)
 - [Unbranched ketones](#unbranched-ketones)
 - [Branched ketones](#branched-ketones)
-- [Cyclic ketones](#cyclic-ketones)
 - [Unsaturated ketones](#unsaturated-ketones)
-- [Ketenes](#ketenes)
+- [Cyclic ketones](#cyclic-ketones)
 - [Substituted ketones](#substituted-ketones)
+- [Ketenes](#ketenes)
 - [Dicarbonyls](#dicarbonyls)
 - [Terminal n-alkyl nitrates](#terminal-linear-alkyl-nitrates)
 - [Internal n-alkyl nitrates](#internal-linear-alkyl-nitrates)
@@ -25,403 +25,391 @@ protocol, in TUV 5.2.1 as well as in DSMACC for the following compound classes:
 - [Criegee intermediates](#criegee-intermediates)
 - [Polyfunctionals](#polyfunctional-chromophores)
 
+Please ensure that `vers` is set to `2` in the `params` file in TUV.
+This should set all cross section and quantum yield options correctly to
+the preferred values in the MCM/GECKO-A protocol. You can double check that
+options are check correctly for a given species by checking the 2. parameter
+in xsvers or qyvers, respectively. The index compared to the log message
+should yield in the option detailed in the MCM/GECKO-A protocol.
 
 See also [schematics of the new protocol](https://github.com/pb866/KPP/wiki/Decision%20tree) or return to [start page](https://github.com/pb866/KPP/wiki/Home).
 
 
 ## Inorganic species
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(0–1)   |  J(1)   |   2  | O3 -> O2 + O(1D)
- J(0–2)   |  J(2)   |   3  | O3 -> O2 + O(3P)
- J(0–3)   |  J(3)   |   5  | H2O2 -> 2 OH
- J(0–4)   |  J(4)   |   6  | NO2 -> NO + O(3P)
- J(0–5)   |  J(5)   |   7  | NO3 -> NO + O2
- J(0–6)   |  J(6)   |   8  | NO3 -> NO2 + O(3P)
- J(0–7)   |  J(7)   |  12  | HNO2 -> OH + NO
- J(0–8)   |  J(8)   |  13  | HNO3 -> OH + NO2
- J(0–9)   |  J(9)   |  18  | HNO4 -> HO2 + NO2
- J(0–10)  |  J(10)  |  19  | HNO4 -> OH + NO3
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+   J(1)     |   2  | O3 -> O2 + O(1D)
+   J(2)     |   3  | O3 -> O2 + O(3P)
+   J(3)     |   5  | H2O2 -> 2 OH
+   J(4)     |   6  | NO2 -> NO + O(3P)
+   J(5)     |   7  | NO3 -> NO + O2
+   J(6)     |   8  | NO3 -> NO2 + O(3P)
+   J(7)     |  12  | HNO2 -> OH + NO
+   J(8)     |  13  | HNO3 -> OH + NO2
+   J(9)     |  18  | HNO4 -> HO2 + NO2
+   J(10)    |  19  | HNO4 -> OH + NO3
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Linear aldehydes
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(1–1)   |  J(1001)  |   22 | CH2O -> H + HCO
- J(1–2)   |  J(1002)  |   23 | CH2O -> H2 + CO
- J(1–3)   |  J(1003)  |   24 | CH3CHO -> CH3 + HCO
- J(1–4)   |  J(1004)  |   26 | CH3CHO -> CH3CO + H
- J(1–5)   |  J(1005)  |   28 | C2H5CHO -> C2H5 + HCO
- J(1–6)   |  J(1006)  |  135 | n-C3H7CHO -> n-C3H7 + CHO
- J(1–7)   |  J(1007)  |  136 | n-C3H7CHO -> C2H4 + CH2CHOH
- J(1–8)   |  J(1008)  |  144 | n-C4H9CHO -> C4H9 +  CHO
- J(1–9)   |  J(1009)  |  145 | n-C4H9CHO -> CH3CH=CH2 +  CH2=CHOH
- J(1–10)  |  J(1010)  |  146 | n-C4H9CHO -> 2-methylcyclobutanol
- J(1–11)  |  J(1011)  |  160 | n-C5H11CHO -> C5H11 + CHO
- J(1–12)  |  J(1012)  |  161 | n-C5H11CHO -> C2H5CH=CH2 + CH2=CHOH
- J(1–13)  |  J(1013)  |  162 | n-C5H11CHO -> 2-ethylcyclobutanol
- J(1–14)  |  J(1014)  |  169 | n-C6H13CHO -> C6H13 + CHO
- J(1–15)  |  J(1015)  |  170 | n-C6H13CHO -> C3H7CH=CH2 + CH2=CHOH
- J(1–16)  |  J(1016)  |  171 | n-C6H13CHO -> 2-propylcyclobutanol
- J(1–17)  |  J(1017)  |  224 | nALD -> products
+   MCM      | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+ J(11011)   |   22 | CH2O -> H + HCO
+ J(11012)   |   23 | CH2O -> H2 + CO
+ J(11021)   |   24 | CH3CHO -> CH3 + HCO
+ J(11022)   |   26 | CH3CHO -> CH3CO + H
+ J(11031)   |   28 | C2H5CHO -> C2H5 + HCO
+ J(11041)   |  134 | n-C3H7CHO -> n-C3H7 + CHO
+ J(11042)   |  135 | n-C3H7CHO -> C2H4 + CH2CHOH
+ J(11051)   |  139 | n-C4H9CHO -> C4H9 +  CHO
+ J(11061)   |  151 | n-C5H11CHO -> C5H11 + CHO
+ J(11071)   |  157 | n-C6H13CHO -> C6H13 + CHO
+ J(11081)   |  198 | n-C7H15CHO -> C7H15 + CHO
+ J(11091)   |  204 | nALD -> products
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Branched aldehydes
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(1–18)  |  J(1018)  |  141 | i-C3H7CHO -> i-C3H7 + CHO
- J(1–19)  |  J(1019)  |  153 | i-C4H9CHO -> C4H9 + CHO
- J(1–20)  |  J(1020)  |  154 | i-C4H9CHO -> CH3CH=CH2 + CH2=CHOH
- J(1–21)  |  J(1021)  |  155 | sec-C4H9CHO -> C4H9 + CHO
- J(1–22)  |  J(1022)  |  156 | sec-C4H9CHO  -> CH3CH=CHOH + CH2=CH2
- J(1–23)  |  J(1023)  |  157 | t-C4H9CHO -> C4H9 + CHO
- J(1–24)  |  J(1024)  |  185 | C4H9CH(C2H5)CHO -> C7H15 + CHO
- J(1–25)  |  J(1025)  |  186 | C4H9CH(C2H5)CHO -> C7H16 + CO
- J(1–26)  |  J(1026)  |  227 | MeALD -> products
- J(1–27)  |  J(1027)  |  187 | AlkALD -> products
- J(1–28)  |  J(1028)  |  158 | tALD -> products
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(12011)  |  138 | i-C3H7CHO -> i-C3H7 + CHO
+  J(12021)  |  145 | i-C4H9CHO -> C4H9 + CHO
+  J(12022)  |  146 | i-C4H9CHO -> CH3CH=CH2 + CH2=CHOH
+  J(12031)  |  147 | sec-C4H9CHO -> C4H9 + CHO
+  J(12032)  |  148 | sec-C4H9CHO  -> CH3CH=CHOH + CH2=CH2
+  J(12041)  |  149 | t-C4H9CHO -> C4H9 + CHO
+  J(12051)  |  171 | C4H9CH(C2H5)CHO -> C7H15 + CHO
+  J(12061)  |  150 | tALD -> products
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Unsaturated aldehydes
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(1–29)  |  J(1029)  |   52 | CH2=CHCHO -> CH2=CH + CHO
- J(1–30)  |  J(1030)  |   53 | CH2=CHCHO -> CH2=CH2 + CO
- J(1–31)  |  J(1031)  |   55 | CH2=CHCHO -> CH2=CHCO + H
- J(1–32)  |  J(1032)  |   61 | CH3COCH=CH2 -> CH3 + C2H3CO
- J(1–33)  |  J(1033)  |   62 | CH3COCH=CH2 -> C2H3 + CH3CO
- J(1–34)  |  J(1034)  |   63 | CH3COCH=CH2 -> C3H6 + CO
- J(1–35)  |  J(1035)  |  182 | 2-hexenal -> 1-pentenyl radical + CHO
- J(1–36)  |  J(1036)  |  183 | 2-hexenal -> 1-pentene + CO
- J(1–37)  |  J(1037)  |  184 | 2-hexenal -> C3H7CH=CHCO + H
- J(1–38)  |  J(1038)  |  212 | hexadienal -> 1-pentenyl radical + CHO
- J(1–39)  |  J(1039)  |  213 | hexadienal -> 1,3-pentadiene + CO
- J(1–40)  |  J(1040)  |  214 | hexadienal -> CH3CH=CHCH=CHCO + H
- J(1–41)  |  J(1041)  |   56 | CH2=C(CH3)CHO -> CH2=CCH3 + CHO
- J(1–42)  |  J(1042)  |   57 | CH2=C(CH3)CHO -> CH3CH=CH2 + CO
- J(1–43)  |  J(1043)  |   59 | CH2=C(CH3)CHO -> CH2=C(CH3)CO + H
- J(1–44)  |  J(1044)  |  201 | CH3C(CH3)=CHCHO -> (CH3)2C=CH + CHO
- J(1–45)  |  J(1045)  |  202 | CH3C(CH3)=CHCHO -> (CH3)2C=CH2 + CO
- J(1–46)  |  J(1046)  |  203 | CH3C(CH3)=CHCHO -> (CH3)2C=CHCO + H
- J(1–47)  |  J(1047)  |  190 | CH3CH=C(CH3)CHO -> CH3CH=CCH3 + CHO
- J(1–48)  |  J(1048)  |  191 | CH3CH=C(CH3)CHO -> CH3CH=CHCH3 + CO
- J(1–49)  |  J(1049)  |  192 | CH3CH=C(CH3)CHO -> CH3CH=C(CH3)CO + H
- J(1–50)  |  J(1050)  |  230 | luALD -> NI products
- J(1–51)  |  J(1051)  |  231 | luALD -> alkene + CO
- J(1–52)  |  J(1052)  |  232 | luALD -> acyl + H
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(13011)  |   50 | CH2=CHCHO -> CH2=CH + CHO
+  J(13012)  |   51 | CH2=CHCHO -> CH2=CH2 + CO
+  J(13013)  |   53 | CH2=CHCHO -> CH2=CHCO + H
+  J(13021)  |  165 | CH3CH=CHCHO -> CH3CH=CH + CHO
+  J(13022)  |  166 | CH3CH=CHCHO -> CH3CH=CH2 + CO
+  J(13023)  |  167 | CH3CH=CHCHO -> CH3CH=CHCO + H
+  J(13031)  |  168 | 2-hexenal -> 1-pentenyl radical + CHO
+  J(13032)  |  169 | 2-hexenal -> 1-pentene + CO
+  J(13033)  |  170 | 2-hexenal -> C3H7CH=CHCO + H
+  J(13041)  |  189 | hexadienal -> 1-pentenyl radical + CHO
+  J(13042)  |  190 | hexadienal -> 1,3-pentadiene + CO
+  J(13043)  |  191 | hexadienal -> CH3CH=CHCH=CHCO + H
+  J(13051)  |   54 | CH2=C(CH3)CHO -> CH2=CCH3 + CHO
+  J(13052)  |   55 | CH2=C(CH3)CHO -> CH3CH=CH2 + CO
+  J(13053)  |   57 | CH2=C(CH3)CHO -> CH2=C(CH3)CO + H
+  J(13061)  |  181 | CH3C(CH3)=CHCHO -> (CH3)2C=CH + CHO
+  J(13062)  |  182 | CH3C(CH3)=CHCHO -> (CH3)2C=CH2 + CO
+  J(13063)  |  183 | CH3C(CH3)=CHCHO -> (CH3)2C=CHCO + H
+  J(13071)  |  173 | CH3CH=C(CH3)CHO -> CH3CH=CCH3 + CHO
+  J(13072)  |  174 | CH3CH=C(CH3)CHO -> CH3CH=CHCH3 + CO
+  J(13073)  |  175 | CH3CH=C(CH3)CHO -> CH3CH=C(CH3)CO + H
+  J(13081)  |  206 | luALD -> NI products
+  J(13082)  |  207 | luALD -> alkene + CO
+  J(13083)  |  208 | luALD -> acyl + H
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Substituted aldehydes
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(1–53)  |  J(1053)  |   64 | HOCH2CHO -> products
- J(1–54)  |  J(1054)  |  178 | Glycidaldehyde -> products
- J(1–55)  |  J(1055)  |   31 | ALD3OHqy -> R(OH) + HCO
- J(1–56)  |  J(1056)  |  137 | ALD4OHqy -> NI products
- J(1–57)  |  J(1057)  |  138 | ALD4OHqy -> NII products
- J(1–58)  |  J(1058)  |  147 | C5nALDOHqy -> NI products
- J(1–59)  |  J(1059)  |  148 | C5nALDOHqy -> NII products
- J(1–60)  |  J(1060)  |  149 | C5nALDOHqy -> cycl. product
- J(1–61)  |  J(1061)  |  163 | C6nALDOHqy -> NI products
- J(1–62)  |  J(1062)  |  164 | C6nALDOHqy -> NII products
- J(1–63)  |  J(1063)  |  165 | C6nALDOHqy -> cycl. product
- J(1–64)  |  J(1064)  |  172 | C7nALDOHqy -> NI products
- J(1–65)  |  J(1065)  |  173 | C7nALDOHqy -> NII products
- J(1–66)  |  J(1066)  |  174 | C7nALDOHqy -> cycl. product
- J(1–67)  |  J(1067)  |  225 | nALDOHqy -> products
- J(1–68)  |  J(1068)  |  228 | MeALDOHqy -> products
- J(1–69)  |  J(1069)  |  188 | AlkALDOHqy -> products
- J(1–70)  |  J(1070)  |  159 | tALDOH -> products
- J(1–71)  |  J(1071)  |  233 | luALDOHqy -> NI products
- J(1–72)  |  J(1072)  |  234 | luALDOHqy -> alkene + CO
- J(1–73)  |  J(1073)  |  235 | luALDOHqy -> acyl + H
- J(1–74)  |  J(1074)  |  215 | uuALDOHqy -> NI products
- J(1–75)  |  J(1075)  |  216 | uuALDOHqy -> diene + CO
- J(1–76)  |  J(1076)  |  217 | uuALDOHqy -> acyl + H
- J(1–77)  |  J(1077)  |  193 | aMeC4uALDOHqy -> NI products
- J(1–78)  |  J(1078)  |  194 | aMeC4uALDOHqy -> alkene + CO
- J(1–79)  |  J(1079)  |  195 | aMeC4uALDOHqy -> acyl + H
- J(1–80)  |  J(1080)  |  204 | bMeC4uALDOHqy -> NI products
- J(1–81)  |  J(1081)  |  205 | bMeC4uALDOHqy -> alkene + CO
- J(1–82)  |  J(1082)  |  206 | bMeC4uALDOHqy -> acyl + H
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(15011)  |   62 | HOCH2CHO -> CH2OH + HCO
+  J(15021)  |  163 | Glycidaldehyde -> oxyranyl radical + CHO
+  J(15031)  |   31 | ALD3OH -> R(OH) + HCO
+  J(15041)  |  136 | ALD4OH -> NI products
+  J(15042)  |  137 | ALD4OH -> NII products
+  J(15051)  |  142 | C5nALDOH -> NI products
+  J(15061)  |  154 | C6nALDOH -> NI products
+  J(15071)  |  160 | C7nALDOH -> NI products
+  J(15081)  |  201 | C8nALDOH -> NI products
+  J(15091)  |  205 | nALDOH -> products
+  J(15211)  |  209 | luALDOH -> NI products
+  J(15212)  |  210 | luALDOH -> alkene + CO
+  J(15213)  |  211 | luALDOH -> acyl + H
+  J(15221)  |  192 | uuALDOH -> NI products
+  J(15222)  |  193 | uuALDOH -> diene + CO
+  J(15223)  |  194 | uuALDOH -> acyl + H
+  J(15231)  |  176 | aMeC4uALDOH -> NI products
+  J(15232)  |  177 | aMeC4uALDOH -> alkene + CO
+  J(15233)  |  178 | aMeC4uALDOH -> acyl + H
+  J(15241)  |  184 | bMeC4uALDOH -> NI products
+  J(15242)  |  185 | bMeC4uALDOH -> alkene + CO
+  J(15243)  |  186 | bMeC4uALDOH -> acyl + H
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Unbranched ketones
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(2–1)   |  J(2001)  |   65 | CH3COCH3 -> CH3CO + CH3
- J(2–2)   |  J(2002)  |   66 | CH3COCH3 -> CO + 2 CH3
- J(2–3)   |  J(2003)  |   67 | CH3COCH2CH3 -> CH3CO + CH2CH3
- J(2–4)   |  J(2004)  |  243 | C3H7COCH3 -> CH3CO + C3H7
- J(2–5)   |  J(2005)  |  245 | C3H7COCH3 -> C3H7 + CO + CH3
- J(2–6)   |  J(2006)  |  246 | C3H7COCH3 -> CH3C(OH)=CH2 + CH2=CH2
- J(2–7)   |  J(2007)  |  242 | C2H5COC2H5 -> C2H5CO + C2H5
- J(2–8)   |  J(2008)  |  241 | C2H5COC2H5 -> 2 C2H5 + CO
- J(2–9)   |  J(2009)  |  247 | C4H9COCH3 -> CH3CH=CH2 + CH2=C(OH)CH3
- J(2–10)  |  J(2010)  |  248 | C3H7COC2H5 -> C2H5CO + C3H7
- J(2–11)  |  J(2011)  |  249 | C3H7COC2H5 -> C3H7CO + C2H5
- J(2–12)  |  J(2012)  |  250 | C3H7COC2H5 -> C3H7 + CO + C2H5
- J(2–13)  |  J(2013)  |  251 | C3H7COC2H5 -> C2H5C(OH)=CH2 + CH2=CH2
- J(2–14)  |  J(2014)  |  293 | lcKet -> products
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(21011)  |   65 | CH3COCH3 -> CH3CO + CH3
+  J(21012)  |   66 | CH3COCH3 -> CO + 2 CH3
+  J(21021)  |   67 | CH3COCH2CH3 -> CH3CO + CH2CH3
+  J(21031)  |  216 | C3H7COCH3 -> CH3CO + C3H7
+  J(21032)  |  218 | C3H7COCH3 -> C3H7 + CO + CH3
+  J(21033)  |  219 | C3H7COCH3 -> CH3C(OH)=CH2 + CH2=CH2
+  J(21041)  |  215 | C2H5COC2H5 -> C2H5CO + C2H5
+  J(21051)  |  220 | C4H9COCH3 -> CH3CH=CH2 + CH2=C(OH)CH3
+  J(21061)  |  221 | C3H7COC2H5 -> C2H5CO + C3H7
+  J(21062)  |  222 | C3H7COC2H5 -> C3H7CO + C2H5
+  J(21063)  |  223 | C3H7COC2H5 -> C3H7 + CO + C2H5
+  J(21064)  |  224 | C3H7COC2H5 -> C2H5C(OH)=CH2 + CH2=CH2
+  J(21071)  |  267 | lcKet -> products
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Branched ketones
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(2–15)  |  J(2015)  |  252 | MIPK -> CH3CO + i-C3H7
- J(2–16)  |  J(2016)  |  253 | MIPK -> i-C3H7CO + CH3
- J(2–17)  |  J(2017)  |  256 | MIBK -> products
- J(2–18)  |  J(2018)  |  264 | 5-Me-2-hexanone -> products
- J(2–19)  |  J(2019)  |  262 | 4-Me-2-hexanone -> CH3C(OH)=CH2 + 2-butene
- J(2–20)  |  J(2020)  |  263 | 4-Me-2-hexanone -> CH3C(OH)=CH2 + 1-butene
- J(2–21)  |  J(2021)  |  269 | CH3CH(CH3)COCH(CH3)2 -> products
-
- [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
-
-
-## Cyclic ketones
-
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(2–22)  |  J(2022)  |  270 | c-C3H4O -> C2H4 + CO
- J(2–23)  |  J(2023)  |  271 | c-C3H4O -> further products
- J(2–24)  |  J(2024)  |  273 | c-C4H6O -> C2H4 + CH2=C=O
- J(2–25)  |  J(2025)  |  275 | c-C4H6O -> c-C3H6 + CO
- J(2–26)  |  J(2026)  |  277 | c-C5H8O -> 2 C2H4 + CO
- J(2–27)  |  J(2027)  |  278 | c-C5H8O -> c-C4H8 + CO
- J(2–28)  |  J(2028)  |  279 | c-C5H8O -> CH2=CHCH2CH2CHO
- J(2–29)  |  J(2029)  |  281 | c-C6H10O -> 5-hexenal
- J(2–30)  |  J(2030)  |  283 | c-C6H10O -> 1-pentene + CO
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(22011)  |  225 | MIPK -> CH3CO + i-C3H7
+  J(22012)  |  226 | MIPK -> i-C3H7CO + CH3
+  J(22013)  |  227 | i-C3H7 + CO + CH3
+  J(22014)  |  228 | CH2=CHOH + CH3CH=CH2
+  J(22021)  |  229 | MIBK -> CH3CO + i-C4H9
+  J(22031)  |  235 | 5-Me-2-hexanone -> CH3CO + CH2CH2CH(CH3)2
+  J(22041)  |  233 | 4-Me-2-hexanone -> CH3C(OH)=CH2 + 2-butene
+  J(22042)  |  234 | 4-Me-2-hexanone -> CH3C(OH)=CH2 + 1-butene
+  J(22051)  |  239 | CH3CH(CH3)COCH(CH3)2 -> i-C3H7CO + i-C3H7
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Unsaturated ketones
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(2–31)  |  J(2031)  |   61 | CH3COCH=CH2 -> CH3 + C2H3CO
- J(2–32)  |  J(2032)  |   62 | CH3COCH=CH2 -> C2H3 + CH3CO
- J(2–33)  |  J(2033)  |   62 | CH3COCH=CH2 -> C2H3 + CH3CO
- J(2–34)  |  J(2034)  |  285 | CH3CH2COCH=CH2 -> C2H5 + C2H3CO
- J(2–35)  |  J(2035)  |  286 | CH3CH2COCH=CH2 -> C2H3 + C2H5CO
- J(2–36)  |  J(2036)  |  287 | CH3CH2COCH=CH2 -> 1-C4H8 + CO
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(23011)  |   59 | CH3COCH=CH2 -> CH3 + C2H3CO
+  J(23021)  |  256 | CH3CH2COCH=CH2 -> C2H5 + C2H3CO
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
-## Ketenes
+## Cyclic ketones
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(2–37)  |  J(2037)  |  308 | CH2=C=O -> CO2 + CO + H2
- J(2–38)  |  J(2038)  |  309 | CH3CH=C=O -> C2H4 + CO
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(24011)  |  241 | c-C3H4O -> C2H4 + CO
+  J(24012)  |  242 | c-C3H4O -> further products
+  J(24021)  |  244 | c-C4H6O -> C2H4 + CH2=C=O
+  J(24022)  |  246 | c-C4H6O -> c-C3H6 + CO
+  J(24031)  |  248 | c-C5H8O -> 2 C2H4 + CO
+  J(24032)  |  249 | c-C5H8O -> c-C4H8 + CO
+  J(24033)  |  250 | c-C5H8O -> CH2=CHCH2CH2CHO
+  J(24041)  |  252 | c-C6H10O -> 5-hexenal
+  J(24042)  |  254 | c-C6H10O -> 1-pentene + CO
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Substituted ketones
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(2–39)  |  J(2039)  |   68 | CH2(OH)COCH3 -> CH3CO + CH2(OH)
- J(2–40)  |  J(2040)  |   69 | CH2(OH)COCH3 -> CH2(OH)CO + CH3
- J(2–41)  |  J(2041)  |  289 | CH3COC2H4OH -> CH3CO + CH2CH2OH
- J(2–42)  |  J(2042)  |  290 | CH3COCH(OH)CH3 -> CH3CO + CH3CHOH
- J(2–43)  |  J(2043)  |  292 | CH3COC(CH3)2OH -> CH3CO + (CH3)2COH
- J(2–44)  |  J(2044)  |  294 | lcKet(OH) -> products
- J(2–45)  |  J(2045)  |  295 | cKet(t-OH) -> products
- J(2–46)  |  J(2046)  |  297 | a-br. Ket(OH) -> products
- J(2–47)  |  J(2047)  |  298 | a-br. Ket(t-OH) -> products
- J(2–48)  |  J(2048)  |  299 | b-br. Ket(OH) -> products
- J(2–49)  |  J(2049)  |  303 | uKet(t-OH) -> RdCO + ROH
- J(2–50)  |  J(2050)  |  304 | uKet(t-OH) -> ROHCO + Rd
- J(2–51)  |  J(2051)  |  305 | uKet(t-OH) -> alkene + CO
- J(2–52)  |  J(2052)  |  300 | uKet(OH) -> RdCO + ROH
- J(2–53)  |  J(2053)  |  301 | uKet(OH) -> ROHCO + Rd
- J(2–54)  |  J(2054)  |  302 | uKet(OH) -> alkene + CO
- J(2–55)  |  J(2055)  |   83 | genPYR(poly)
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(25011)  |   68 | CH2(OH)COCH3 -> CH3CO + CH2(OH)
+  J(25021)  |  260 | CH3COC2H4OH -> CH3 + COCH2CH2OH
+  J(25031)  |  262 | CH3COCH(OH)CH3 -> CH3CO + CH3CHOH
+  J(25041)  |  264 | CH3COC(CH3)2OH -> CH3 + (CH3)2C(OH)CO
+  J(25051)  | mk24 | uKet(t-OH) -> RdCO + ROH (needs development)
+  J(25052)  | mk24 | uKet(t-OH) -> ROHCO + Rd (needs development)
+  J(25053)  | mk24 | uKet(t-OH) -> alkene + CO (needs development)
+  J(25061)  | mk24 | uKet(OH) -> RdCO + ROH (needs development)
+  J(25062)  | mk24 | uKet(OH) -> ROHCO + Rd (needs development)
+  J(25063)  | mk24 | uKet(OH) -> alkene + CO (needs development)
+  J(25071)  |   79 | CH3COCOOH -> CH3CHO + CO2
+
+ [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+
+
+## Ketenes
+
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(26011)  |  271 | CH2=C=O -> CO2 + CO + H2
+  J(26012)  |  272 | CH3CH=C=O -> C2H4 + CO
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Dicarbonyls
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(3–1)   |  J(3001)  |   71 | CHOCHO -> H2 + 2 CO
- J(3–2)   |  J(3002)  |   72 | CHOCHO -> CH2O + CO
- J(3–3)   |  J(3003)  |   70 | CHOCHO -> 2 HO2 + 2 CO
- J(3–4)   |  J(3004)  |   74 | CH3COCHO -> CH3CO + HCO
- J(3–5)   |  J(3005)  |   75 | CH3COCOCH3 -> Products
- J(3–6)   |  J(3006)  |  311 | CHOCH=CHCHO -> 3H-furan-2-one
- J(3–7)   |  J(3007)  |  313 | CH3COCH=CHCHO -> 5Me-3H-2-furanone
- J(3–8)   |  J(3008)  |  314 | CH3COCH=CHCHO -> CH3 + CHOCH=CHCO
- J(3–9)   |  J(3009)  |  315 | CH3COCH=CHCHO -> CH3COCH=CH2 + CO
- J(3–10)  |  J(3010)  |  319 | CH3COCH=CHCOCH3 -> CH3CO + CH=CHCOCH3
- J(3–11)  |  J(3011)  |  318 | CHOCH=CHCH=CHCHO -> diformyl cyclobutene
- J(3–12)  |  J(3012)  |  142 | pinonaldehyde -> R + CO + HO2
- J(3–13)  |  J(3013)  |  143 | caronaldehyde -> R + CO + HO2
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(31011)  |   70 | CHOCHO -> 2 HO2 + 2 CO
+  J(31012)  |   72 | CHOCHO -> CH2O + CO
+  J(31013)  |   73 | Ald (mult)
+  J(31021)  |   75 | CH3COCHO -> CH3CO + HCO
+  J(31031)  |   76 | CH3COCOCH3 -> Products
+  J(33011)  |  274 | CHOCH=CHCHO -> 3H-furan-2-one
+  J(33021)  |  276 | CH3COCH=CHCHO -> 5Me-3H-2-furanone
+  J(33022)  |  277 | CH3COCH=CHCHO -> CH3 + CHOCH=CHCO
+  J(33023)  |  278 | CH3COCH=CHCHO -> CH3COCH=CH2 + CO
+  J(33031)  |  282 | CH3COCH=CHCOCH3 -> CH3CO + CH=CHCOCH3
+  J(33041)  |  281 | CHOCH=CHCH=CHCHO -> diformyl cyclobutene
+  J(34011)  |  283 | pinonaldehyde -> R + CO + HO2
+  J(34021)  |  284 | caronaldehyde -> R + CO + HO2
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Terminal linear alkyl nitrates
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(4–1)   |  J(4001)  |   35 | CH3ONO2 -> CH3O + NO2
- J(4–2)   |  J(4002)  |   39 | C2H5ONO2 -> C2H5O + NO2
- J(4–3)   |  J(4003)  |   40 | n-C3H7ONO2 -> C3H7O + NO2
- J(4–4)   |  J(4004)  |   41 | 1-C4H9ONO2 -> 1-C4H9O + NO2
- J(4–5)   |  J(4005)  |  320 | n-C5H11ONO2 -> n-C5H11O + NO2
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(41011)  |   34 | CH3ONO2 -> CH3O + NO2
+  J(41021)  |   37 | C2H5ONO2 -> C2H5O + NO2
+  J(41031)  |   38 | n-C3H7ONO2 -> C3H7O + NO2
+  J(41041)  |   39 | 1-C4H9ONO2 -> 1-C4H9O + NO2
+  J(41051)  |  285 | n-C5H11ONO2 -> n-C5H11O + NO2
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Internal linear alkyl nitrates
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(4–6)   |  J(4006)  |   43 | CH3CHONO2CH3 -> CH3CHOCH3 + NO2
- J(4–7)   |  J(4007)  |   42 | 2-C4H9ONO2 -> 2-C4H9O + NO2
- J(4–8)   |  J(4008)  |  321 | 2-C5H11ONO2 -> 2-C5H11O + NO2
- J(4–9)   |  J(4009)  |  322 | 3-C5H11ONO2 -> 3-C5H11O + NO2
- J(4–10)  |  J(4010)  |  323 | C5H11ONO2 -> C5H11O + NO2
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(41111)  |   41 | CH3CHONO2CH3 -> CH3CHOCH3 + NO2
+  J(41121)  |   40 | 2-C4H9ONO2 -> 2-C4H9O + NO2
+  J(41131)  |  286 | 2-C5H11ONO2 -> 2-C5H11O + NO2
+  J(41141)  |  287 | 3-C5H11ONO2 -> 3-C5H11O + NO2
+  J(41151)  |  288 | C5H11ONO2 -> C5H11O + NO2
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Branched alkyl nitrates
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(4–11)  |  J(4011)  |  325 | i-C4H9ONO2 -> i-C4H9O + NO2
- J(4–12)  |  J(4012)  |   46 | C(CH3)3(ONO2) -> C(CH3)3(O.) + NO2
- J(4–13)  |  J(4013)  |  326 | i-C5H11ONO2 -> i-C5H11O + NO2
- J(4–14)  |  J(4014)  |  324 | c-C5H11ONO2 -> c-C5H11O + NO2
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(42011)  |  290 | i-C4H9ONO2 -> i-C4H9O + NO2
+  J(42021)  |   44 | C(CH3)3(ONO2) -> C(CH3)3(O.) + NO2
+  J(42031)  |  291 | i-C5H11ONO2 -> i-C5H11O + NO2
+  J(44011)  |  289 | c-C5H11ONO2 -> c-C5H11O + NO2
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Substituted alkyl nitrates
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(4–15)  |  J(4015)  |   44 | CH2(OH)CH2(ONO2) -> CH2(OH)CH2(O.) + NO2
- J(4–16)  |  J(4016)  |  328 | C1(OH)NO3 -> C1(OH)O + NO2
- J(4–17)  |  J(4017)  |  329 | R(OH)NO3 -> R(OH)O + NO2
- J(4–18)  |  J(4018)  |  330 | iR(OH)NO3 -> iR(OH)O + NO2
- J(4–19)  |  J(4019)  |  331 | tR(OH)NO3 -> tR(OH)O + NO2
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(45011)  |   42 | CH2(OH)CH2(ONO2) -> CH2(OH)CH2(O.) + NO2
+  J(45021)  |  292 | C1(OH)NO3 -> C1(OH)O + NO2
+  J(45031)  |  293 | R(OH)NO3 -> R(OH)O + NO2
+  J(45041)  |  294 | iR(OH)NO3 -> iR(OH)O + NO2
+  J(45051)  |  295 | tR(OH)NO3 -> tR(OH)O + NO2
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Further nitrogen compounds
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(4–20)  |  J(4020)  |  353 | CH3NO2 -> CH3 + NO2
- J(4–21)  |  J(4020)  |  354 | RNO2 -> 1-alkene + HONO
- J(4–22)  |  J(4020)  |   38 | ROONO2 -> products
- J(4–23)  |  J(4021)  |   48 | CH3CO(OONO2) -> CH3CO(OO) + NO2
- J(4–24)  |  J(4022)  |   49 | CH3CO(OONO2) -> CH3CO(O) + NO3
- J(4–25)  |  J(4023)  |   50 | CH3CH2CO(OONO2) -> CH3CH2CO(OO) + NO2
- J(4–26)  |  J(4024)  |   51 | CH3CH2CO(OONO2) -> CH3CH2CO(O) + NO3
- J(4–27)  |  J(4025)  |  332 | PAN -> RCO(OO) + NO2
- J(4–28)  |  J(4026)  |  333 | PAN -> RCO(O) + NO3
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(46011)  |  321 | CH3NO2 -> CH3 + NO2
+  J(46012)  |  322 | RNO2 -> 1-alkene + HONO
+  J(46021)  |  323 | C2H5NO2 -> C2H5 + NO2
+  J(46022)  |  324 | C2H5NO2 -> C2H4 + HONO
+  J(47011)  |   35 | CH3(OONO2) -> CH3(OO) + NO2
+  J(48011)  |   46 | CH3CO(OONO2) -> CH3CO(OO) + NO2
+  J(48012)  |   47 | CH3CO(OONO2) -> CH3CO(O) + NO3
+  J(48021)  |   48 | CH3CH2CO(OONO2) -> CH3CH2CO(OO) + NO2
+  J(48022)  |   49 | CH3CH2CO(OONO2) -> CH3CH2CO(O) + NO3
+  J(48031)  |  296 | PAN -> RCO(OO) + NO2
+  J(48032)  |  297 | PAN -> RCO(O) + NO3
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Alkyl dinitrates
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(5–1)   |  J(5001)  |  334 | CH3CH(NO3)CH2NO3 -> products
- J(5–2)   |  J(5002)  |  335 | C2H5CH(NO3)CH2NO3 -> products
- J(5–3)   |  J(5003)  |  336 | CH3CH(NO3)CH(NO3)CH3 -> RO. + NO2
- J(5–4)   |  J(5004)  |  340 | C6H9-1-CH3-1,2-NO3 -> products
- J(5–5)   |  J(5005)  |  337 | CH2(NO3)CH=CHCH2NO3 -> RO. + NO2
- J(5–6)   |  J(5006)  |  338 | CH2=CHCH(NO3)CH2NO3 -> products
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(51011)  |  298 | CH3CH(NO3)CH2NO3 -> CH3CH(NO3)CH2O + NO2
+  J(51021)  |  300 | C2H5CH(NO3)CH2NO3 -> C2H5CH(NO3)CH2O + NO2
+  J(51031)  |  302 | CH3CH(NO3)CH(NO3)CH3 -> RO. + NO2
+  J(54011)  |  307 | CH3C1(NO3)\[CH2\]4C1H(NO3) -> R1O + NO2
+  J(53011)  |  303 | CH2(NO3)CH=CHCH2NO3 -> RO. + NO2
+  J(53021)  |  304 | CH2=CHCH(NO3)CH2NO3 -> CH2=CHCH(NO3)CH2O + NO2
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Alkyl hydroperoxides
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(6–1)   |  J(6001)  |   33 | CH3OOH -> CH3O + OH
- J(6–2)   |  J(6002)  |  341 | (CH3)3COOH -> (CH3)3CO + OH
- J(6–3)   |  J(6003)  |   34 | HOCH2OOH -> HOCH2O. + OH
- J(6–4)   |  J(6004)  |   78 | CH3CO(OOH) -> Products
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(61011)  |   32 | CH3OOH -> CH3O + OH
+  J(62011)  |  309 | (CH3)3COOH -> (CH3)3CO + OH
+  J(65011)  |   33 | HOCH2OOH -> HOCH2O. + OH
+  J(66011)  |   78 | CH3CO(OOH) -> Products
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Criegee intermediates
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(7–1)   |  J(7001)  |  347 | CH2OO -> HCHO + O(3P)
- J(7–2)   |  J(7002)  |  348 | CH3CHOO -> CH3CHO + O(3P)
- J(7–3)   |  J(7003)  |  349 | synCH3CHOO -> CH3CHO + O(3P)
- J(7–4)   |  J(7004)  |  350 | antiCH3CHOO -> CH3CHO + O(3P)
- J(7–5)   |  J(7005)  |  351 | C2H5CHOO -> C2H5CHO + O(3P)
- J(7–6)   |  J(7006)  |  352 | (CH3)2COO -> CH3COCH3 + O(3P)
+Below _j_ values are only recommendations and not part of the actual protocol
+due to the insignificance of Criegee intermediate photolysis.
+
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(71011)  |  315 | CH2OO -> HCHO + O(3P)
+  J(71021)  |  316 | CH3CHOO -> CH3CHO + O(3P)
+  J(71022)  |  317 | synCH3CHOO -> CH3CHO + O(3P)
+  J(71023)  |  318 | antiCH3CHOO -> CH3CHO + O(3P)
+  J(71031)  |  319 | C2H5CHOO -> C2H5CHO + O(3P)
+  J(72011)  |  320 | (CH3)2COO -> CH3COCH3 + O(3P)
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
 
 ## Polyfunctional chromophores
 
-   MCM     |  DSMACC   | TUV  | TUV reaction label
-----------:|----------:|-----:|:------------------
- J(8–1)   |  J(8001)  |   45 | CH3COCH2(ONO2) -> CH3COCH2(O.) + NO2
- J(8–2)   |  J(8002)  |  342 | C2H5COCH2NO3 -> C2H5COCH2O + NO2
- J(8–3)   |  J(8003)  |  343 | CH3COCH(NO3)CH3 -> CH3COCH(O.)CH3 + NO2
- J(8–4)   |  J(8004)  |  344 | C6H9-2-=O-1-NO3 -> RO. + NO2
- J(8–5)   |  J(8005)  |  345 | CH3COCH2CH2CH(OOH)CH3 -> RO. + OH
- J(8–6)   |  J(8006)  |  346 | oxohexyl-hydroperoxide -> RO. + OH
- J(8–7)   |  J(8007)  |   27 | genCH3CHO(poly)
- J(8–8)   |  J(8008)  |   29 | genC2H5CHO(poly)
- J(8–9)   |  J(8009)  |  239 | genluALD(poly)
- J(8–10)  |  J(8010)  |  210 | genbMeuAld(poly)
- J(8–11)  |  J(8011)  |  199 | genaMeuAld(poly)
- J(8–12)  |  J(8012)  |  221 | genluuALD(poly)
- J(8–13)  |  J(8013)  |   30 | genC2H5CHO(OHpoly)
- J(8–14)  |  J(8014)  |  240 | genluALD(OHpoly)
- J(8–15)  |  J(8015)  |  211 | genbMeuAldOH(poly)
- J(8–16)  |  J(8016)  |  200 | genaMeuAldOH(poly)
- J(8–17)  |  J(8017)  |  222 | genluuALD(OHpoly)
- J(8–18)  |  J(8018)  |  272 | genC3cKet
- J(8–19)  |  J(8019)  |  276 | genC4cKet
- J(8–20)  |  J(8020)  |  280 | genC5cKet
- J(8–21)  |  J(8021)  |  284 | genC6cKet
- J(8–22)  |  J(8022)  |  288 | genuKet(poly)
- J(8–23)  |  J(8023)  |  310 | genKete(poly)
- J(8–25)  |  J(8025)  |  307 | genuKet(t-OHpoly)
- J(8–26)  |  J(8026)  |   73 | genDICAR(Ald)
- J(8–27)  |  J(8027)  |   76 | genDICAR(Ket)
+MCM/GECKO-A | TUV  | TUV reaction label
+-----------:|-----:|:------------------
+  J(81011)  |   43 | CH3COCH2(ONO2) -> CH3COCH2(O.) + NO2
+  J(81021)  |  310 | C2H5COCH2NO3 -> C2H5COCH2O + NO2
+  J(81031)  |  311 | CH3COCH(NO3)CH3 -> CH3COCH(O.)CH3 + NO2
+  J(81041)  |  312 | O=C1H\[CH2\]4C1HNO3 -> RO. + NO2
+  J(81111)  |  313 | CH3COCH2CH2CH(OOH)CH3 -> RO. + OH
+  J(81121)  |  314 | oxohexyl-hydroperoxide -> RO. + OH
+  J(82011)  |   27 | genCH3CHO(poly)
+  J(82021)  |   29 | genC2H5CHO(poly)
+  J(82111)  |  212 | genluALD(poly)
+  J(82121)  |  187 | genbMeuAld(poly)
+  J(82131)  |  179 | genaMeuAld(poly)
+  J(82211)  |  195 | genluuALD(poly)
+  J(83011)  |   30 | genC2H5CHO(OHpoly)
+  J(83111)  |  213 | genluALD(OHpoly)
+  J(83121)  |  188 | genbMeuAldOH(poly)
+  J(83131)  |  180 | genaMeuAldOH(poly)
+  J(83211)  |  196 | genluuALD(OHpoly)
+  J(84011)  |  243 | genC3cKet
+  J(84021)  |  247 | genC4cKet
+  J(84031)  |  251 | genC5cKet
+  J(84041)  |  255 | genC6cKet
+  J(85011)  |  259 | genuKet(poly)
+  J(86011)  |  273 | genKete(poly)
+  J(87011)  | mk24 | genuKet(t-OHpoly) (needs development)
+  J(87021)  | mk24 | genuKet(OHpoly) (needs development)
+  J(88011)  |   74 | Ald (poly)
+  J(88111)  |  275 | uDICARaa(poly)
+  J(88121)  |  280 | uDICARak(poly)
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
