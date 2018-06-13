@@ -6,5 +6,5 @@ for outside groups is needed.
 
 Currently available:
 
-- [Decision tree for the MCM/GECKO photolysis protocol](https://github.com/pb866/KPP/wiki/Decision%20tree)
-- [Photolysis reaction numbers in the different model frameworks](https://github.com/pb866/KPP/wiki/Photolysis%20reaction%20numbers)
+- [Decision tree for the MCM/GECKO photolysis protocol](Decision%20tree)
+- [Photolysis reaction numbers in the different model frameworks](Photolysis%20reaction%20numbers)
