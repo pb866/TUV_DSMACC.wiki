@@ -9,8 +9,8 @@ more double-bonded carbon groups. Further rules exist for compounds bearing a C6
 ring with internal keto groups or compounds with distant carbonyl groups. For the
 latter compounds, rules from the mono-carbonyl decision trees are use:
 
-- [Mono-aldehydes](https://github.com/pb866/KPP/wiki/Mono-aldehydes)
-- [Mono-ketones](https://github.com/pb866/KPP/wiki/Mono-ketones)
+- [Mono-aldehydes](Mono-aldehydes)
+- [Mono-ketones](Mono-ketones)
 
 The routine loops over all different carbonyl groups
 
@@ -22,7 +22,7 @@ The routine loops over all different carbonyl groups
 and determines the _j_ values and mechanistic data individually. For each carbonyl group,
 individual photolysis reactions are generated.
 
-Further rules exist for [compounds with a carbonyl group and a different chromephore type ](https://github.com/pb866/KPP/wiki/Polyfunctional%20chromophores) or [for other chromophore types](https://github.com/pb866/KPP/wiki/Decision%20tree).
+Further rules exist for [compounds with a carbonyl group and a different chromephore type ](Polyfunctional%20chromophores) or [for other chromophore types](Decision%20tree).
 
 ![Polycarbonyl Decision Tree](https://github.com/pb866/KPP/blob/master/Manual/DICAR.jpg)
 

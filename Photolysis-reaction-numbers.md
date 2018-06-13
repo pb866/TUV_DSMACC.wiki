@@ -32,7 +32,7 @@ options are check correctly for a given species by checking the 2. parameter
 in xsvers or qyvers, respectively. The index compared to the log message
 should yield in the option detailed in the MCM/GECKO-A protocol.
 
-See also [schematics of the new protocol](https://github.com/pb866/KPP/wiki/Decision%20tree) or return to [start page](https://github.com/pb866/KPP/wiki/Home).
+See also [schematics of the new protocol](Decision%20tree) or return to [start page](Home).
 
 
 ## Inorganic species
