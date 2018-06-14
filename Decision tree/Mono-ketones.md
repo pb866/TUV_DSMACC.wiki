@@ -8,6 +8,6 @@ The schematic below details the decision tree for mono-ketones or compounds with
 
 Klick the links above or [return to the main page](Decision%20tree) for additional decision trees of further chromophores.
 
-![Ketone Decision Tree](https://github.com/pb866/KPP/blob/master/Manual/KET.jpg)
+![Ketone Decision Tree](https://github.com/pb866/Protocol/wiki/FIG/KET.jpg)
 
 [Back to top](Mono-ketones)

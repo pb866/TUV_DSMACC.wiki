@@ -24,6 +24,6 @@ individual photolysis reactions are generated.
 
 Further rules exist for [compounds with a carbonyl group and a different chromephore type ](Polyfunctional%20chromophores) or [for other chromophore types](Decision%20tree).
 
-![Polycarbonyl Decision Tree](https://github.com/pb866/KPP/blob/master/Manual/DICAR.jpg)
+![Polycarbonyl Decision Tree](https://github.com/pb866/Protocol/wiki/FIG/DICAR.jpg)
 
 [Back to top](Polycarbonyls)
