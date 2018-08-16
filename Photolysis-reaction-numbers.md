@@ -167,7 +167,7 @@ MCM/GECKO-A | TUV  | TUV reaction label
   J(21062)  |  222 | C3H7COC2H5 -> C3H7CO + C2H5
   J(21063)  |  223 | C3H7COC2H5 -> C3H7 + CO + C2H5
   J(21064)  |  224 | C3H7COC2H5 -> C2H5C(OH)=CH2 + CH2=CH2
-  J(21071)  |  267 | lcKet -> products
+  J(21071)  |  329 | lKET5 -> products
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
@@ -194,7 +194,7 @@ MCM/GECKO-A | TUV  | TUV reaction label
 MCM/GECKO-A | TUV  | TUV reaction label
 -----------:|-----:|:------------------
   J(23011)  |   59 | CH3COCH=CH2 -> CH3 + C2H3CO
-  J(23021)  |  256 | CH3CH2COCH=CH2 -> C2H5 + C2H3CO
+  J(23021)  |  260 | CH3CH2COCH=CH2 -> C2H5 + C2H3CO
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
@@ -212,6 +212,8 @@ MCM/GECKO-A | TUV  | TUV reaction label
   J(24033)  |  250 | c-C5H8O -> CH2=CHCH2CH2CHO
   J(24041)  |  252 | c-C6H10O -> 5-hexenal
   J(24042)  |  254 | c-C6H10O -> 1-pentene + CO
+  J(24051)  |  260 | c-C7H12O -> 6-heptenal
+  J(24052)  |  262 | c-C7H12O -> 1-hexene + CO
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
@@ -221,9 +223,9 @@ MCM/GECKO-A | TUV  | TUV reaction label
 MCM/GECKO-A | TUV  | TUV reaction label
 -----------:|-----:|:------------------
   J(25011)  |   68 | CH2(OH)COCH3 -> CH3CO + CH2(OH)
-  J(25021)  |  260 | CH3COC2H4OH -> CH3 + COCH2CH2OH
-  J(25031)  |  262 | CH3COCH(OH)CH3 -> CH3CO + CH3CHOH
-  J(25041)  |  264 | CH3COC(CH3)2OH -> CH3 + (CH3)2C(OH)CO
+  J(25021)  |  264 | CH3COC2H4OH -> CH3 + COCH2CH2OH
+  J(25031)  |  266 | CH3COCH(OH)CH3 -> CH3CO + CH3CHOH
+  J(25041)  |  268 | CH3COC(CH3)2OH -> CH3 + (CH3)2C(OH)CO
   J(25051)  | mk24 | uKet(t-OH) -> RdCO + ROH (needs development)
   J(25052)  | mk24 | uKet(t-OH) -> ROHCO + Rd (needs development)
   J(25053)  | mk24 | uKet(t-OH) -> alkene + CO (needs development)
@@ -239,8 +241,8 @@ MCM/GECKO-A | TUV  | TUV reaction label
 
 MCM/GECKO-A | TUV  | TUV reaction label
 -----------:|-----:|:------------------
-  J(26011)  |  271 | CH2=C=O -> CO2 + CO + H2
-  J(26012)  |  272 | CH3CH=C=O -> C2H4 + CO
+  J(26011)  |  275 | CH2=C=O -> CO2 + CO + H2
+  J(26012)  |  276 | CH3CH=C=O -> C2H4 + CO
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
@@ -254,14 +256,14 @@ MCM/GECKO-A | TUV  | TUV reaction label
   J(31013)  |   73 | Ald (mult)
   J(31021)  |   75 | CH3COCHO -> CH3CO + HCO
   J(31031)  |   76 | CH3COCOCH3 -> Products
-  J(33011)  |  274 | CHOCH=CHCHO -> 3H-furan-2-one
-  J(33021)  |  276 | CH3COCH=CHCHO -> 5Me-3H-2-furanone
-  J(33022)  |  277 | CH3COCH=CHCHO -> CH3 + CHOCH=CHCO
-  J(33023)  |  278 | CH3COCH=CHCHO -> CH3COCH=CH2 + CO
-  J(33031)  |  282 | CH3COCH=CHCOCH3 -> CH3CO + CH=CHCOCH3
-  J(33041)  |  281 | CHOCH=CHCH=CHCHO -> diformyl cyclobutene
-  J(34011)  |  283 | pinonaldehyde -> R + CO + HO2
-  J(34021)  |  284 | caronaldehyde -> R + CO + HO2
+  J(33011)  |  278 | CHOCH=CHCHO -> 3H-furan-2-one
+  J(33021)  |  280 | CH3COCH=CHCHO -> 5Me-3H-2-furanone
+  J(33022)  |  281 | CH3COCH=CHCHO -> CH3 + CHOCH=CHCO
+  J(33023)  |  282 | CH3COCH=CHCHO -> CH3COCH=CH2 + CO
+  J(33031)  |  286 | CH3COCH=CHCOCH3 -> CH3CO + CH=CHCOCH3
+  J(33041)  |  285 | CHOCH=CHCH=CHCHO -> diformyl cyclobutene
+  J(34011)  |  287 | pinonaldehyde -> R + CO + HO2
+  J(34021)  |  288 | caronaldehyde -> R + CO + HO2
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
@@ -274,7 +276,7 @@ MCM/GECKO-A | TUV  | TUV reaction label
   J(41021)  |   37 | C2H5ONO2 -> C2H5O + NO2
   J(41031)  |   38 | n-C3H7ONO2 -> C3H7O + NO2
   J(41041)  |   39 | 1-C4H9ONO2 -> 1-C4H9O + NO2
-  J(41051)  |  285 | n-C5H11ONO2 -> n-C5H11O + NO2
+  J(41051)  |  289 | n-C5H11ONO2 -> n-C5H11O + NO2
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
@@ -285,9 +287,9 @@ MCM/GECKO-A | TUV  | TUV reaction label
 -----------:|-----:|:------------------
   J(41111)  |   41 | CH3CHONO2CH3 -> CH3CHOCH3 + NO2
   J(41121)  |   40 | 2-C4H9ONO2 -> 2-C4H9O + NO2
-  J(41131)  |  286 | 2-C5H11ONO2 -> 2-C5H11O + NO2
-  J(41141)  |  287 | 3-C5H11ONO2 -> 3-C5H11O + NO2
-  J(41151)  |  288 | C5H11ONO2 -> C5H11O + NO2
+  J(41131)  |  290 | 2-C5H11ONO2 -> 2-C5H11O + NO2
+  J(41141)  |  291 | 3-C5H11ONO2 -> 3-C5H11O + NO2
+  J(41151)  |  292 | C5H11ONO2 -> C5H11O + NO2
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
@@ -296,10 +298,10 @@ MCM/GECKO-A | TUV  | TUV reaction label
 
 MCM/GECKO-A | TUV  | TUV reaction label
 -----------:|-----:|:------------------
-  J(42011)  |  290 | i-C4H9ONO2 -> i-C4H9O + NO2
+  J(42011)  |  294 | i-C4H9ONO2 -> i-C4H9O + NO2
   J(42021)  |   44 | C(CH3)3(ONO2) -> C(CH3)3(O.) + NO2
-  J(42031)  |  291 | i-C5H11ONO2 -> i-C5H11O + NO2
-  J(44011)  |  289 | c-C5H11ONO2 -> c-C5H11O + NO2
+  J(42031)  |  295 | i-C5H11ONO2 -> i-C5H11O + NO2
+  J(44011)  |  293 | c-C5H11ONO2 -> c-C5H11O + NO2
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
@@ -309,10 +311,10 @@ MCM/GECKO-A | TUV  | TUV reaction label
 MCM/GECKO-A | TUV  | TUV reaction label
 -----------:|-----:|:------------------
   J(45011)  |   42 | CH2(OH)CH2(ONO2) -> CH2(OH)CH2(O.) + NO2
-  J(45021)  |  292 | C1(OH)NO3 -> C1(OH)O + NO2
-  J(45031)  |  293 | R(OH)NO3 -> R(OH)O + NO2
-  J(45041)  |  294 | iR(OH)NO3 -> iR(OH)O + NO2
-  J(45051)  |  295 | tR(OH)NO3 -> tR(OH)O + NO2
+  J(45021)  |  296 | C1(OH)NO3 -> C1(OH)O + NO2
+  J(45031)  |  297 | R(OH)NO3 -> R(OH)O + NO2
+  J(45041)  |  298 | iR(OH)NO3 -> iR(OH)O + NO2
+  J(45051)  |  299 | tR(OH)NO3 -> tR(OH)O + NO2
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
@@ -321,17 +323,17 @@ MCM/GECKO-A | TUV  | TUV reaction label
 
 MCM/GECKO-A | TUV  | TUV reaction label
 -----------:|-----:|:------------------
-  J(46011)  |  321 | CH3NO2 -> CH3 + NO2
-  J(46012)  |  322 | RNO2 -> 1-alkene + HONO
-  J(46021)  |  323 | C2H5NO2 -> C2H5 + NO2
-  J(46022)  |  324 | C2H5NO2 -> C2H4 + HONO
+  J(46011)  |  325 | CH3NO2 -> CH3 + NO2
+  J(46012)  |  326 | RNO2 -> 1-alkene + HONO
+  J(46021)  |  327 | C2H5NO2 -> C2H5 + NO2
+  J(46022)  |  328 | C2H5NO2 -> C2H4 + HONO
   J(47011)  |   35 | CH3(OONO2) -> CH3(OO) + NO2
   J(48011)  |   46 | CH3CO(OONO2) -> CH3CO(OO) + NO2
   J(48012)  |   47 | CH3CO(OONO2) -> CH3CO(O) + NO3
   J(48021)  |   48 | CH3CH2CO(OONO2) -> CH3CH2CO(OO) + NO2
   J(48022)  |   49 | CH3CH2CO(OONO2) -> CH3CH2CO(O) + NO3
-  J(48031)  |  296 | PAN -> RCO(OO) + NO2
-  J(48032)  |  297 | PAN -> RCO(O) + NO3
+  J(48031)  |  300 | PAN -> RCO(OO) + NO2
+  J(48032)  |  301 | PAN -> RCO(O) + NO3
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
@@ -340,12 +342,12 @@ MCM/GECKO-A | TUV  | TUV reaction label
 
 MCM/GECKO-A | TUV  | TUV reaction label
 -----------:|-----:|:------------------
-  J(51011)  |  298 | CH3CH(NO3)CH2NO3 -> CH3CH(NO3)CH2O + NO2
-  J(51021)  |  300 | C2H5CH(NO3)CH2NO3 -> C2H5CH(NO3)CH2O + NO2
-  J(51031)  |  302 | CH3CH(NO3)CH(NO3)CH3 -> RO. + NO2
-  J(54011)  |  307 | CH3C1(NO3)\[CH2\]4C1H(NO3) -> R1O + NO2
-  J(53011)  |  303 | CH2(NO3)CH=CHCH2NO3 -> RO. + NO2
-  J(53021)  |  304 | CH2=CHCH(NO3)CH2NO3 -> CH2=CHCH(NO3)CH2O + NO2
+  J(51011)  |  302 | CH3CH(NO3)CH2NO3 -> CH3CH(NO3)CH2O + NO2
+  J(51021)  |  304 | C2H5CH(NO3)CH2NO3 -> C2H5CH(NO3)CH2O + NO2
+  J(51031)  |  306 | CH3CH(NO3)CH(NO3)CH3 -> RO. + NO2
+  J(54011)  |  311 | CH3C1(NO3)\[CH2\]4C1H(NO3) -> R1O + NO2
+  J(53011)  |  307 | CH2(NO3)CH=CHCH2NO3 -> RO. + NO2
+  J(53021)  |  308 | CH2=CHCH(NO3)CH2NO3 -> CH2=CHCH(NO3)CH2O + NO2
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
@@ -355,7 +357,7 @@ MCM/GECKO-A | TUV  | TUV reaction label
 MCM/GECKO-A | TUV  | TUV reaction label
 -----------:|-----:|:------------------
   J(61011)  |   32 | CH3OOH -> CH3O + OH
-  J(62011)  |  309 | (CH3)3COOH -> (CH3)3CO + OH
+  J(62011)  |  313 | (CH3)3COOH -> (CH3)3CO + OH
   J(65011)  |   33 | HOCH2OOH -> HOCH2O. + OH
   J(66011)  |   78 | CH3CO(OOH) -> Products
 
@@ -369,12 +371,12 @@ due to the insignificance of Criegee intermediate photolysis.
 
 MCM/GECKO-A | TUV  | TUV reaction label
 -----------:|-----:|:------------------
-  J(71011)  |  315 | CH2OO -> HCHO + O(3P)
-  J(71021)  |  316 | CH3CHOO -> CH3CHO + O(3P)
-  J(71022)  |  317 | synCH3CHOO -> CH3CHO + O(3P)
-  J(71023)  |  318 | antiCH3CHOO -> CH3CHO + O(3P)
-  J(71031)  |  319 | C2H5CHOO -> C2H5CHO + O(3P)
-  J(72011)  |  320 | (CH3)2COO -> CH3COCH3 + O(3P)
+  J(71011)  |  319 | CH2OO -> HCHO + O(3P)
+  J(71021)  |  320 | CH3CHOO -> CH3CHO + O(3P)
+  J(71022)  |  321 | synCH3CHOO -> CH3CHO + O(3P)
+  J(71023)  |  322 | antiCH3CHOO -> CH3CHO + O(3P)
+  J(71031)  |  323 | C2H5CHOO -> C2H5CHO + O(3P)
+  J(72011)  |  324 | (CH3)2COO -> CH3COCH3 + O(3P)
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
@@ -384,11 +386,11 @@ MCM/GECKO-A | TUV  | TUV reaction label
 MCM/GECKO-A | TUV  | TUV reaction label
 -----------:|-----:|:------------------
   J(81011)  |   43 | CH3COCH2(ONO2) -> CH3COCH2(O.) + NO2
-  J(81021)  |  310 | C2H5COCH2NO3 -> C2H5COCH2O + NO2
-  J(81031)  |  311 | CH3COCH(NO3)CH3 -> CH3COCH(O.)CH3 + NO2
-  J(81041)  |  312 | O=C1H\[CH2\]4C1HNO3 -> RO. + NO2
-  J(81111)  |  313 | CH3COCH2CH2CH(OOH)CH3 -> RO. + OH
-  J(81121)  |  314 | oxohexyl-hydroperoxide -> RO. + OH
+  J(81021)  |  314 | C2H5COCH2NO3 -> C2H5COCH2O + NO2
+  J(81031)  |  315 | CH3COCH(NO3)CH3 -> CH3COCH(O.)CH3 + NO2
+  J(81041)  |  316 | O=C1H\[CH2\]4C1HNO3 -> RO. + NO2
+  J(81111)  |  317 | CH3COCH2CH2CH(OOH)CH3 -> RO. + OH
+  J(81121)  |  318 | oxohexyl-hydroperoxide -> RO. + OH
   J(82011)  |   27 | genCH3CHO(poly)
   J(82021)  |   29 | genC2H5CHO(poly)
   J(82111)  |  212 | genluALD(poly)
@@ -404,12 +406,13 @@ MCM/GECKO-A | TUV  | TUV reaction label
   J(84021)  |  247 | genC4cKet
   J(84031)  |  251 | genC5cKet
   J(84041)  |  255 | genC6cKet
-  J(85011)  |  259 | genuKet(poly)
-  J(86011)  |  273 | genKete(poly)
+  J(84051)  |  263 | genC7cKet
+  J(85011)  |  263 | genuKet(poly)
+  J(86011)  |  277 | genKete(poly)
   J(87011)  | mk24 | genuKet(t-OHpoly) (needs development)
   J(87021)  | mk24 | genuKet(OHpoly) (needs development)
   J(88011)  |   74 | Ald (poly)
-  J(88111)  |  275 | uDICARaa(poly)
-  J(88121)  |  280 | uDICARak(poly)
+  J(88111)  |  279 | uDICARaa(poly)
+  J(88121)  |  284 | uDICARak(poly)
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
