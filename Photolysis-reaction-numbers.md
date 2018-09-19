@@ -39,16 +39,16 @@ See also [schematics of the new protocol](Decision%20tree) or return to [start p
 
 MCM/GECKO-A | TUV  | TUV reaction label
 -----------:|-----:|:------------------
-      J(1)  |    2 | O3 -> O2 + O(1D)
-      J(2)  |    3 | O3 -> O2 + O(3P)
-      J(3)  |    5 | H2O2 -> 2 OH
-      J(4)  |    6 | NO2 -> NO + O(3P)
-      J(5)  |    7 | NO3 -> NO + O2
-      J(6)  |    8 | NO3 -> NO2 + O(3P)
-      J(7)  |   12 | HNO2 -> OH + NO
-      J(8)  |   13 | HNO3 -> OH + NO2
-      J(9)  |   18 | HNO4 -> HO2 + NO2
-     J(10)  |   19 | HNO4 -> OH + NO3
+ J(1)       |    2 | O3 -> O2 + O(1D)
+ J(2)       |    3 | O3 -> O2 + O(3P)
+ J(3)       |    5 | H2O2 -> 2 OH
+ J(4)       |    6 | NO2 -> NO + O(3P)
+ J(5)       |    7 | NO3 -> NO + O2
+ J(6)       |    8 | NO3 -> NO2 + O(3P)
+ J(7)       |   12 | HNO2 -> OH + NO
+ J(8)       |   13 | HNO3 -> OH + NO2
+ J(9)       |   18 | HNO4 -> HO2 + NO2
+ J(10)      |   19 | HNO4 -> OH + NO3
 
  [Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
 
