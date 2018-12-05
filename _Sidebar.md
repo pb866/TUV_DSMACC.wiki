@@ -16,4 +16,3 @@
 [MCM/GECKO-A reaction numbers](MCM-GECKO-A-photolysis-reaction-numbers)  
 [MCMv3.x reaction numbers](MCMv3.x-photolysis-reaction-numbers)  
 [MCM/GECKO-A parameterisations](MCM-GECKO-A-photolysis-parameterisations)  
-https://github.com/pb866/KPP/wiki/MCM-GECKO-A-photolysis-reaction-numbers#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522
