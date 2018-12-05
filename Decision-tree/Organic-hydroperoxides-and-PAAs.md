@@ -16,6 +16,6 @@ Branched alkyl hydroperoxides | _J(6002)_
 Peroxy acids (PAAs)           | _J(6004)_
 
 
-![Alkyl Hydroperoxide Decision Tree](https://github.com/pb866/KPP/wiki/FIG/ROOH.jpg)
+![Alkyl Hydroperoxide Decision Tree](FIG/ROOH.jpg)
 
 [Back to top](Organic-hydroperoxides-and-PAAs)

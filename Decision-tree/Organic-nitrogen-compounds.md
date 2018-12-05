@@ -38,6 +38,6 @@ Alkyl pernitrates       | _J(4022)_
 PANs                    | _J(4027)_ (NO2 channel)
 |                       | _J(4028)_ (NO3 channel)
 
-![Alkyl Nitrate Decision Tree](https://github.com/pb866/KPP/wiki/FIG/NIT.jpg)
+![Alkyl Nitrate Decision Tree](FIG/NIT.jpg)
 
 [Back to top](Organic-nitrogen-compounds)
