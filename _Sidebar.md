@@ -14,5 +14,5 @@
 ## [Photolysis database](Photolysis%20database)
 
 [MCM/GECKO-A reaction numbers](MCM-GECKO-A%20photolysis%20reaction%20numbers)  
-[MCM/GECKO-A reaction numbers](MCMv3.x%20photolysis%20reaction%20numbers)  
-[MCM/GECKO-A reaction numbers](MCM-GECKO-A%20photolysis%20parameterisations)  
+[MCMv3.x reaction numbers](MCMv3.x%20photolysis%20reaction%20numbers)  
+[MCM/GECKO-A parameterisations](MCM-GECKO-A%20photolysis%20parameterisations)  
