@@ -1,3 +1,3 @@
 [Home](Home) |
-[Decision tree](Decision%20tree) |
-[Photolysis reaction numbers](Photolysis%20database)
+[Decision tree](Decision-tree) |
+[Photolysis reaction numbers](Photolysis-database)

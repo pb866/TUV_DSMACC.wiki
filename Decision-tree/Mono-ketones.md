@@ -4,9 +4,9 @@ The schematic below details the decision tree for mono-ketones or compounds with
 
 - [Mono-aldehydes](Mono-aldehydes)
 - [Di- and polycarbonyls](Polycarbonyls)
-- [Compounds with polyfunctional chromophores](Polyfunctional%20chromophores)
+- [Compounds with polyfunctional chromophores](Polyfunctional-chromophores)
 
-Klick the links above or [return to the main page](Decision%20tree) for additional decision trees of further chromophores.
+Klick the links above or [return to the main page](Decision-tree) for additional decision trees of further chromophores.
 
 ![Ketone Decision Tree](https://github.com/pb866/KPP/wiki/FIG/KET.jpg)
 

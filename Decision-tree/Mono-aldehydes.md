@@ -7,9 +7,9 @@ of compounds with a carbonyl group is found for:
 
 - [Mono-ketones](Mono-ketones)
 - [Di- and polycarbonyls](Polycarbonyls)
-- [Compounds with polyfunctional chromophores](Polyfunctional%20chromophores)
+- [Compounds with polyfunctional chromophores](Polyfunctional-chromophores)
 
-Klick the links above or [return to the main page](Decision%20tree) for additional decision trees of further chromophores.
+Klick the links above or [return to the main page](Decision-tree) for additional decision trees of further chromophores.
 
 ![Aldehyde Decision Tree](https://github.com/pb866/KPP/wiki/FIG/ALD.jpg)
 

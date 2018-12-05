@@ -24,7 +24,7 @@ and in TUV 5.2.x for the following compound classes:
 - [Alkyl hydroperoxides](#alkyl-hydroperoxides)
 - [Criegee intermediates](#criegee-intermediates)
 - [Polyfunctionals](#polyfunctional-chromophores)
-- [Halogens](#edwards-et-al-mcm-halogen-extensions)
+- [Halogens](#halogen-extensions)
 
 Please ensure that `vers` is set to `2` in the `params` file in TUV.
 This should set all cross section and quantum yield options correctly to
@@ -33,7 +33,7 @@ options are check correctly for a given species by checking the 2. parameter
 in xsvers or qyvers, respectively. The index compared to the log message
 should yield in the option detailed in the MCM/GECKO-A protocol.
 
-See also [schematics of the new protocol](Decision%20tree) or return to [start page](Home).
+See also [schematics of the new protocol](Decision-tree) or return to [start page](Home).
 
 
 ## Inorganic species
@@ -70,7 +70,7 @@ J(11061)    | 159 | n-C5H11CHO -> C5H11 + CHO
 J(11071)    | 167 | n-C6H13CHO -> C6H13 + CHO
 J(11081)    | 212 | n-C7H15CHO -> C7H15 + CHO
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Branched aldehydes
@@ -87,7 +87,7 @@ J(12051)    | 183 | C4H9CH(C2H5)CHO -> C7H15 + CHO
 J(12061)    | 155 | tALD -> products
 J(12071)    | 156 | neoC5H11CHO -> neoC5H11 + CHO
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Unsaturated aldehydes
@@ -119,7 +119,7 @@ J(13081)    | 220 | luALD -> NI products
 J(13082)    | 221 | luALD -> alkene + CO
 J(13083)    | 222 | luALD -> acyl + H
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Substituted aldehydes
@@ -137,7 +137,7 @@ J(15071)    | 215 | C8nALDOH -> NI products
 J(15111)    | 185 | intAldOH -> R + CHO
 J(16021)    | 175 | Glycidaldehyde -> oxyranyl radical + CHO
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Unbranched ketones
@@ -160,7 +160,7 @@ J(21071)    | 364 | lKET5 -> products
 J(21081)    | 239 | 4-heptanone -> NI products
 J(21091)    | 241 | 4-octanone -> NI products
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Branched ketones
@@ -187,7 +187,7 @@ J(22131)    | 245 | n-C3H7COCH(CH3)2 -> i-C3H7COCH3 + C2H4
 J(22141)    | 246 | CH3COCH2C(CH3)3 -> NI products
 J(22151)    | 258 | di-sec-butyl ketone -> sec-C4H9COCH2CH3 + C2H4
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Unsaturated ketones
@@ -197,7 +197,7 @@ MCM/GECKO-A | TUV | TUV reaction label
 J(23011)    |  59 | CH3COCH=CH2 -> CH3 + C2H3CO
 J(23021)    | 295 | CH3CH2COCH=CH2 -> C2H5 + C2H3CO
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Cyclic ketones
@@ -216,7 +216,7 @@ J(24042)    | 289 | c-C6H10O -> 1-pentene + CO
 J(24051)    | 291 | c-C7H12O -> 6-heptenal
 J(24052)    | 293 | c-C7H12O -> 1-hexene + CO
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Substituted ketones
@@ -230,7 +230,7 @@ J(25041)    | 303 | CH3COC(CH3)2OH -> CH3 + (CH3)2C(OH)CO
 J(25071)    |  79 | CH3COCOOH -> CH3CHO + CO2
 J(25081)    | 304 | CH3COCH2C(CH3)2OH -> CH3COCH2 + CH3C(OH)CH3
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Ketenes
@@ -240,7 +240,7 @@ MCM/GECKO-A | TUV | TUV reaction label
 J(26011)    | 310 | CH2=C=O -> CO2 + CO + H2
 J(26012)    | 311 | CH3CH=C=O -> C2H4 + CO
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Dicarbonyls
@@ -261,7 +261,7 @@ J(33041)    | 320 | CHOCH=CHCH=CHCHO -> diformyl cyclobutene
 J(34011)    | 322 | pinonaldehyde -> R + CO + HO2
 J(34021)    | 323 | caronaldehyde -> R + CO + HO2
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Terminal linear alkyl nitrates
@@ -274,7 +274,7 @@ J(41031)    |  38 | n-C3H7ONO2 -> C3H7O + NO2
 J(41041)    |  39 | 1-C4H9ONO2 -> 1-C4H9O + NO2
 J(41051)    | 324 | n-C5H11ONO2 -> n-C5H11O + NO2
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Internal linear alkyl nitrates
@@ -287,7 +287,7 @@ J(41131)    | 325 | 2-C5H11ONO2 -> 2-C5H11O + NO2
 J(41141)    | 326 | 3-C5H11ONO2 -> 3-C5H11O + NO2
 J(41151)    | 327 | C5H11ONO2 -> C5H11O + NO2
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Branched alkyl nitrates
@@ -299,7 +299,7 @@ J(42021)    |  44 | C(CH3)3(ONO2) -> C(CH3)3(O.) + NO2
 J(42031)    | 330 | i-C5H11ONO2 -> i-C5H11O + NO2
 J(44011)    | 328 | c-C5H11ONO2 -> c-C5H11O + NO2
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Substituted alkyl nitrates
@@ -312,7 +312,7 @@ J(45031)    | 332 | R(OH)NO3 -> R(OH)O + NO2
 J(45041)    | 333 | iR(OH)NO3 -> iR(OH)O + NO2
 J(45051)    | 334 | tR(OH)NO3 -> tR(OH)O + NO2
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Further nitrogen compounds
@@ -331,7 +331,7 @@ J(48022)    |  49 | CH3CH2CO(OONO2) -> CH3CH2CO(O) + NO3
 J(48031)    | 335 | PAN -> RCO(OO) + NO2
 J(48032)    | 336 | PAN -> RCO(O) + NO3
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Alkyl dinitrates
@@ -344,7 +344,7 @@ J(51031)    | 341 | CH3CH(NO3)CH(NO3)CH3 -> RO. + NO2
 J(53011)    | 342 | CH2(NO3)CH=CHCH2NO3 -> RO. + NO2
 J(53021)    | 343 | CH2=CHCH(NO3)CH2NO3 -> CH2=CHCH(NO3)CH2O + NO2
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Alkyl hydroperoxides
@@ -356,7 +356,7 @@ J(62011)    | 348 | (CH3)3COOH -> (CH3)3CO + OH
 J(65011)    |  33 | HOCH2OOH -> HOCH2O. + OH
 J(66011)    |  78 | CH3CO(OOH) -> Products
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Criegee intermediates
@@ -373,7 +373,7 @@ J(71023)    | 357 | antiCH3CHOO -> CH3CHO + O(3P)
 J(71031)    | 358 | C2H5CHOO -> C2H5CHO + O(3P)
 J(72011)    | 359 | (CH3)2COO -> CH3COCH3 + O(3P)
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
 ## Polyfunctional chromophores
@@ -417,10 +417,10 @@ J(88011)    |  74 | Ald (poly)
 J(88111)    | 314 | uDICARaa(poly)
 J(88121)    | 319 | uDICARak(poly)
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
 
 
-## Edwards et al. MCM halogen extensions
+## Halogen extensions
 
 MCM/GECKO-A | TUV | TUV reaction label
 -----------:|----:|:------------------
@@ -437,5 +437,8 @@ J(1010)     |  86 | ClO -> Cl + O(1D)
 J(1011)     |  87 | ClO -> Cl + O(3P)
 J(1012)     |  91 | HCl -> H + Cl
 J(1013)     | 123 | BrNO2 -> Br + NO2
+IO -> I + O
+HOI -> I + OH
+OIO -> I + O2
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)

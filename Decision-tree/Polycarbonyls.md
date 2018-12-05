@@ -22,7 +22,7 @@ The routine loops over all different carbonyl groups
 and determines the _j_ values and mechanistic data individually. For each carbonyl group,
 individual photolysis reactions are generated.
 
-Further rules exist for [compounds with a carbonyl group and a different chromephore type ](Polyfunctional%20chromophores) or [for other chromophore types](Decision%20tree).
+Further rules exist for [compounds with a carbonyl group and a different chromephore type ](Polyfunctional-chromophores) or [for other chromophore types](Decision-tree).
 
 ![Polycarbonyl Decision Tree](https://github.com/pb866/KPP/wiki/FIG/DICAR.jpg)
 

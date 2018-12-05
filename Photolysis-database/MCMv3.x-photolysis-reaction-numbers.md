@@ -7,6 +7,7 @@ and in TUV 5.2.x for the following compound classes:
 - [Carbonyl compounds](#carbonyl-compounds)
 - [Organic hydroperoxides](#organic-hydroperoxides)
 - [Organic nitrates](#organic-nitrates)
+- [Halogen extension](#edwards-et-al-mcm-extensions)
 
 Please ensure that `vers` is set to `2` in the `params` file in TUV.
 This should set all cross section and quantum yield options correctly to

@@ -15,5 +15,5 @@ As in the current MCM/GECKO-A protocol, Criegee intermediates are formed with a
 0.5·_J(7003)_ + 0.5·_J(7004)_ not further detailing any conformer speciation.
 
 Further protocol rules for Criegee intermediates exist for compounds with further
-[polyfunctional chromophores](Polyfunctional%20chromophores).
-For rules of compounds with different chromophore types, see [the main page](Decision%20tree).
+[polyfunctional chromophores](Polyfunctional-chromophores).
+For rules of compounds with different chromophore types, see [the main page](Decision-tree).
