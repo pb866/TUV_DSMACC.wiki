@@ -7,4 +7,4 @@ for outside groups is needed.
 Currently available:
 
 - [Decision tree for the MCM/GECKO photolysis protocol](Decision-tree)
-- [Photolysis reaction numbers in the different model frameworks](Photolysis-reaction-numbers)
+- [Photolysis reaction numbers in the different model frameworks](Photolysis-database)

@@ -2,8 +2,8 @@
 
 This Wiki page details the workflow of the generator in the photolysis protocol. It is split into sections for each chromophore type.
 
-- [Mono-aldehydes](Mono-aldehydes)
-- [Mono-ketones](Mono-ketones)
+- [Mono-aldehydes](Mono–aldehydes)
+- [Mono-ketones](Mono–ketones)
 - [Ketenes](Ketenes)
 - [Di- and polycarbonyls](Polycarbonyls)
 - [Organic nitrogen compounds](Organic-nitrogen-compounds)
@@ -11,7 +11,7 @@ This Wiki page details the workflow of the generator in the photolysis protocol.
 - [Criegee intermediates](Criegee-intermediates)
 - [Compounds with polyfunctional chromophores](Polyfunctional-chromophores)
 
-For links between the new MCM/GECKO-A _j_ values and the TUV 5.2.1 reaction numbers, [see here](Photolysis-reaction-numbers) or return to [start page](Home) for more topics.
+For links between the new MCM/GECKO-A _j_ values and the TUV 5.2.x reaction numbers, [see here](MCM-&-GECKO–A-photolysis-parameterisations) or return to [start page](Home) for more topics.
 
 The figure below shows an overview of the general programme structure of the protocol workflow, while the decision trees of the individual chromophore classes are detailed on separate Wiki pages.
 
