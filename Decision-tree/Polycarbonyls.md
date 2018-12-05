@@ -9,8 +9,8 @@ more double-bonded carbon groups. Further rules exist for compounds bearing a C6
 ring with internal keto groups or compounds with distant carbonyl groups. For the
 latter compounds, rules from the mono-carbonyl decision trees are use:
 
-- [Mono-aldehydes](Mono-aldehydes)
-- [Mono-ketones](Mono-ketones)
+- [Mono-aldehydes](Mono–aldehydes)
+- [Mono-ketones](Mono–ketones)
 
 The routine loops over all different carbonyl groups
 

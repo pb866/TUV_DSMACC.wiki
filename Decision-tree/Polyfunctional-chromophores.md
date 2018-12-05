@@ -19,7 +19,7 @@ This is realised in the generator by summing up individual j values for each chr
 If quantum yields differ from unity, pressure- and temperature-dependent quantum yields
 are re-calculated using a quantum yield of 1 for non-product-determining _j_ values.
 For effective quantum yields, scaling factors are applied to the _j_ values in the
-[photolysis list](https://bitbucket.org/pb866/kpp/src/2622b434f81dfd00f74969005cfa01b82de42a94/Manual/PHOTlist.pdf?at=master&fileviewer=file-view-default)
+[photolysis list](MCM-&-GECKO–A-photolysis-reaction-numbers)
 for single chromophores or multiple chromophores of the same type, and unscaled
 _j_ values are used in compounds with polyfunctional chromophores.
 
@@ -31,7 +31,7 @@ determine the products of the current reaction. All other chromophores only incr
 
 For details of the protocol rules of the various chromophore classes go [back to main page](Decision-tree) and navigate to each class.
 
-![Ranks of polyfunctional chromophore compounds](https://github.com/pb866/KPP/wiki/FIG/tabchrom.jpg)
-![Protocol rules for compounds with polyfunctional chromophores](https://github.com/pb866/KPP/wiki/FIG/POLY.jpg)
+![Ranks of polyfunctional chromophore compounds](FIG/tabchrom.jpg)
+![Protocol rules for compounds with polyfunctional chromophores](FIG/POLY.jpg)
 
 [Back to top](Polyfunctional-chromophores)

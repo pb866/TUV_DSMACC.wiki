@@ -5,7 +5,7 @@ one aldehyde group and additional non-chromophoric substituents. Additional phot
 of compounds with a carbonyl group is found for:
 
 
-- [Mono-ketones](Mono-ketones)
+- [Mono-ketones](Mono–ketones)
 - [Di- and polycarbonyls](Polycarbonyls)
 - [Compounds with polyfunctional chromophores](Polyfunctional-chromophores)
 
@@ -13,4 +13,4 @@ Klick the links above or [return to the main page](Decision-tree) for additional
 
 ![Aldehyde Decision Tree](https://github.com/pb866/KPP/wiki/FIG/ALD.jpg)
 
-[Back to top](Mono-aldehydes)
+[Back to top](Mono–aldehydes)

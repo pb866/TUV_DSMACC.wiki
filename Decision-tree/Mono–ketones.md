@@ -2,7 +2,7 @@
 
 The schematic below details the decision tree for mono-ketones or compounds with one keto group and additional non-chromophoric substituents. Additional photolysis of compounds with a carbonyl group is found for:
 
-- [Mono-aldehydes](Mono-aldehydes)
+- [Mono-aldehydes](Mono–aldehydes)
 - [Di- and polycarbonyls](Polycarbonyls)
 - [Compounds with polyfunctional chromophores](Polyfunctional-chromophores)
 
@@ -10,4 +10,4 @@ Klick the links above or [return to the main page](Decision-tree) for additional
 
 ![Ketone Decision Tree](https://github.com/pb866/KPP/wiki/FIG/KET.jpg)
 
-[Back to top](Mono-ketones)
+[Back to top](Mono–ketones)
