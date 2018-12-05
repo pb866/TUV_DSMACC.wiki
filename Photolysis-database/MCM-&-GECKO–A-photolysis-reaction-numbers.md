@@ -437,8 +437,8 @@ J(1010)     |  86 | ClO -> Cl + O(1D)
 J(1011)     |  87 | ClO -> Cl + O(3P)
 J(1012)     |  91 | HCl -> H + Cl
 J(1013)     | 123 | BrNO2 -> Br + NO2
-IO -> I + O
-HOI -> I + OH
-OIO -> I + O2
+J(1100)     | 365 | IO -> I + O(3P)
+J(1101)     | 366 | HOI -> I + OH
+J(1102)     | 367 | OIO -> I + O2
 
 [Back to the top](#photolysis-reaction-numbers-in-mcmgecko-a-and-tuv-522)
