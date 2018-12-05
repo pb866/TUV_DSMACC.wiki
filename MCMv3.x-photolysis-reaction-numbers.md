@@ -29,7 +29,7 @@ J(6)    |   8 | NO3 -> NO2 + O(3P)
 J(7)    |  12 | HNO2 -> OH + NO
 J(8)    |  13 | HNO3 -> OH + NO2
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmv3x-a-and-tuv-522)
 
 
 ## Carbonyl compounds
@@ -56,7 +56,7 @@ J(33)   |  70 | CHOCHO -> 2 HO2 + 2 CO
 J(34)   |  75 | CH3COCHO -> CH3CO + HCO
 J(35)   |  76 | CH3COCOCH3 -> Products
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmv3x-a-and-tuv-522)
 
 
 ## Organic hydroperoxides
@@ -65,7 +65,7 @@ MCM     | TUV | TUV reaction label
 -------:|----:|:------------------
 J(41)   |  32 | CH3OOH -> CH3O + OH
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmv3x-a-and-tuv-522)
 
 
 ## Organic nitrates
@@ -79,7 +79,7 @@ J(54)   |  41 | CH3CHONO2CH3 -> CH3CHOCH3 + NO2
 J(55)   |  44 | C(CH3)3(ONO2) -> C(CH3)3(O.) + NO2
 J(56)   |  43 | CH3COCH2(ONO2) -> CH3COCH2(O.) + NO2[<sup>(1)</sup>](#additional-explanations)
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmv3x-a-and-tuv-522)
 
 
 ## Edwards et al. MCM extensions
@@ -102,7 +102,7 @@ J(1012) |  91 | HCl -> H + Cl
 J(1013) | 123 | BrNO2 -> Br + NO2
 
 
-[Back to the top](#photolysis-reaction-numbers-in-different-model-frameworks)
+[Back to the top](#photolysis-reaction-numbers-in-mcmv3x-a-and-tuv-522)
 
 
 ## Additional explanations
