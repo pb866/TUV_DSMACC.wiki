@@ -184,3 +184,39 @@ pressure-/temperature-dependent calculations can be performed in this loop
          ENDDO
       ENDDO
 ```
+
+
+## Make function calls
+
+The rxn files `rxn_<...>.f` only deal with the calculations of the product of `xs*qy`,
+the actual calls of the functions are handled elsewhere. All files part of the original
+TUV are called from subroutine `swchem` in SRC/RXN/swchem.f. Additional data for
+MCM/GECKO-A are called from `mcmext` in SRC/RXN/mcmext.f. Both routines are call
+in the main programme in TUV.f.  
+In both files, you determine in which order reactions are handled, which determines the
+order, they are listed in the input files for TUV. First the original TUV files are
+called and then the MCM/GECKO-A extension.
+
+
+## Input files.
+
+Input files consist of a header, where the conditions of the model runs are set
+as well as calculation methods, and certain grids.
+Further names of the I/O files, and what data you want to output and for what
+geographic position (lat/lon/altitude) can be specified. You can also choose,
+whether you want to loop over time or solar zenith angles in your model run.
+See the original TUV README for more help.
+
+In a next section, weighting functions can be set as explained int the original
+TUV README. Finally, reactions can be set for output in the last section.
+The first character of each line is a flag, whether output is written to a text file,
+if set to `T` or the output is ignored, if `F`. The next 3 digits are continous
+reactions numbers followed by a space and the reaction label that is used for output.
+It can be different from the labels in the rxn routines, but it is good practice to
+keep it the same.
+
+Reactions have to be listed in the order subroutines are called and reaction channels
+are listed in each subroutine. As the format is very stiff, this process is prone to
+errors and you can easily map the reactions to the wrong _j_ values without noticing.
+Therefore, TUV input files in the inputs can now be auto-generated with the
+[TUVtools](https://github.com/wacl-york/TUVtools.git). See [TUVtools](https://github.com/wacl-york/TUVtools.git) README for help.
