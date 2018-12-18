@@ -2,6 +2,17 @@
 
 Latest release: 5.2.2-RC1
 
+Changes made by
+
+Peter Bräuer  
+Wolfson Atmospheric Chemistry Laboratories  
+Department of Chemistry  
+University of York  
+York, YO10 5DD
+
+gibhub: pb866
+
+
 ## New folder structure
 
 Source code has been moved to a folder `SRC`. All reaction mechanism related files
@@ -64,6 +75,34 @@ type. The new functions are called from routine `mcmext` in `mcmext.f`, which is
 directly called after `swchem` in the main routine in `TUV.f`.
 
 
+## Bug fixes of the original TUV version
+
+- Include TUV 5.3.2 fix using `dumexp` in subroutine `qyacet` in `qys.f`
+to prevent exponent overflow in rare cases
+- Change upper boundery for quantum yield in `qyacet` in `qys.f` from `.LT. 327`
+  to `.LE. 327.5` as in the original publication
+  (previously, wavelength 327 was never calculated)
+- In `rdinp`, in conditions for default files 1 - 5 (` IF(inpfil(1:1) .EQ. '1') inpfil = 'defin1'`),
+remove the `(1:1)` in all statements, this allows to select the default files 1 - 5
+only, if the input is a `1` to `5` and allows other input files to start with a number.
+Otherwise, the would have been overruled by one of the default options, if they
+started with a number ≤ 5.
+- To select `usrinp` as default output file in `rdinp`, remove the `(1:1)` statement
+in `IF (savfil(1:1) .EQ. '1') savfil = 'usrinp'` to allow other output files to start
+with `1`.
+- Transform `ANGCOS` in `PSNDO` in `rtrans.f` from a real to a real array of length 1 `ANGCOS(1)`
+- Remove `r106` in `rxn.f` with duplicate reaction `CH3CH2(ONO2) -> CH3CH2O + NO2`
+and merge it with reaction `C2H5ONO2 -> C2H5O + NO2` in `r141`
+- A bug has been fixed in `r03` in `rxn.f`, where for option `mabs == 1`,
+cross sections were not assigned correctly due to a wrong assignment of the
+remapped ydata in `inter2` (`yg` instead of `yg1`); for `mabs == 2`, the loop
+assigning JPL94 data above 600nm has been removed as data in `yg` is not used
+elsewhere and the data has already been correctly assigned to `yg1`
+- Remove second cross section option for propionaldehye as data folder/file
+is not available in TUV source code; use second quantum yield option for
+IUPAC data rather than stopping TUV
+
+
 ## Code improvements
 
 - Adjustments to folder paths to new folder structure in all code
@@ -93,6 +132,21 @@ directly called after `swchem` in the main routine in `TUV.f`.
   - `idum`, `em`, `a`, `b`, and `c` in `swphys` in `swphys.f`
   - `cd(kdata)` in `vpair` in `vpair.f`
   - `ut` in `tuv` in `TUV.f`
+  - `yg`, `so3`, `n5`, and `a7` in `r01` in `rxn.f`
+  - `n1` and `x3` in `r02` in `rxn.f`
+  - `n` in `r09` in `rxn.f`
+  - `x2(kdata)`, `x3(kdata)` in `r13` in `rxn.f`
+  - `yg` in `r38` in `rxn.f`
+  - `qy` in `r101` in `rxn.f`
+  - `n2`, `x2`, `y2`, and `yg2` in `r104` in `rxn.f`
+  - `n`, `x1`, and `y1` in `r132` in `rxn.f`
+  - `mabs` in `r140` in `rxn.f`
+  - `n2`, `x2`, `y2`, `yg2`, and `yg` in `r142` in `rxn.f`
+  - `n2`, `x2`, `y2`, `yg2`, `yg`, `mabs`, and `myld` in  `r143`/`r144` in `rxn.f`
+- Omit `qy = 1` statement and multiplication of `qy` and `sig` for HNO2 in
+  `r05`, `r09`, `r16`, `r17`, `r22` – `r38`, `r40` – `r44`, `r47`, `r107`,
+  `r108`, `r110`, `r111`, `r113` – `r117`, `r121`, `r123`, `r124`, `r126` – `r128`,
+  `r130` – `r133`, `r135` – `r137`, `r139` – `r145` in `rxn.f`
 - In `numer.f`, new subroutines `interpol` and `intermat` for linear interpolation
   of vectors and matrices; `interpol` makes variable `ierr` obsolete
 - new function `set_option` in `options.f`
@@ -113,30 +167,27 @@ directly called after `swchem` in the main routine in `TUV.f`.
   - `2` – `MCM4`
 - In `tuv`, call `mcmext` after `swchem` with additional reactions for MCM/GECKO-A
 - Print total number of reactions to screen in `tuv`
-- Insert explicit conversions from double to single precision to make developers
+- Insert explicit conversions from double to single precision using `sngl` to make developers
   aware of the change in precision
-  - `ro2` and `rm` in `lymana` in `la_srb.f`
-  - `C` in `chebev` in `la_srb.f`
-  - `DEC`, `RPD`, `HA`, `TWOPI`, `REFRAC`, `MNANOM`, and `PI` in `SUNAE` in `orbit.f`
-  - `SGN`, `DISCRI`, `W`, `EVALD`, and `EVECD` in `ASYMTX` in `rtrans.f`
-  - `X`, `TWO`, `TMP`, `EN`, `PM2`, and `PROD` in `QGAUSN` in `rtrans.f`
-  - `dsj` and `dhj` in `sphers` in `sphers.f`
-- Explicit conversion to integer of `WKD( I )` in `ASYMTX` in `rtrans.f`
+  - for calculation of `o2xsla` from `ro2` and `rm` in `lymana` in `la_srb.f`
+  - for calculation of `dto2la` from `secchi` and `rm` in `lymana` in `la_srb.f`
+  - for calculation of `D` and `CHEBEV` from `C` and other `real(4)` in `chebev` in `la_srb.f`
+  - for calculation of `EL` from `DEC`, `LAT`, `RPD`, `REFRAC`, and `HA` in `SUNAE` in `orbit.f`
+  - for calculation of `AZ` from `DEC`, `EL`, and `HA` as well as
+    `TWOPI`, `PI` or `RPD` in `SUNAE` in `orbit.f`
+  - for calculation of `EVAL` from `AA`, `SGN`, and `SISCRI` in `ASYMTX` in `rtrans.f`
+  - for calculation of `EVEC` from `AA` and `W` in `ASYMTX` in `rtrans.f`
+  - for calculation of `EVAL` and `EVEC` from `EVALD` and `EVECD` in `ASYMTX` in `rtrans.f`
+  - for calculation of `GMU` and `GWT` from `X`, `TWO`, `TMP`, `EN`, `PM2` and `PROD`
+    in `QGAUSN` in `rtrans.f`
+  - for calculation of `dsdh` from `dsj` and `dhj` in `sphers` in `sphers.f`
+- Explicit conversion to integer of `WKD( I )` for calculation of `J` in `ASYMTX` in `rtrans.f`
 - Remove conversion to `FLOAT` for index `i` in `gridw` in `grids.f` as `wn` is of type `integer`
-
-
-## Bug fixes of the original TUV version
-
-- Include TUV 5.3.2 fix using `dumexp` in subroutine `qyacet` in `qys.f`
-  to prevent exponent overflow in rare cases
-- Change upper boundery for quantum yield in `qyacet` in `qys.f` from `.LT. 327`
-  to `.LE. 327.5` as in the original publication
-- In `rdinp`, in conditions for default files 1 - 5 (` IF(inpfil(1:1) .EQ. '1') inpfil = 'defin1'`),
-  remove the `(1:1)` in all statements, this allows to select the default files 1 - 5
-  only, if the input is a `1` to `5` and allows other input files to start with a number.
-  Otherwise, the would have been overruled by one of the default options, if they
-  started with a number ≤ 5.
-- To select `usrinp` as default output file in `rdinp`, remove the `(1:1)` statement
-  in `IF (savfil(1:1) .EQ. '1') savfil = 'usrinp'` to allow other output files to start
-  with `1`.
-- Transform `ANGCOS` in `PSNDO` in `rtrans.f` from a real to a real array of length 1 `ANGCOS(1)`
+- In `swchem.f`, more descriptive error message, if array size of `j` is exceeded
+- In `rxn.f`, move new formaldehyde routine `pxCH2O` next to the old routine `r10`
+- Rather than cutting IUPAC high-res. data of at 402nm, use 401nm as well; use
+  `y(1)` outside the lower range when remapping data to TUV grid to make sure,
+  401nm value is not changed significantly by spline.
+- Use Roberts and Faher (1989) and Barnes et al. (1993) data outside valid range
+  (this will produce significantly lower quantum yields than measured, but is still
+  better than cross sections of 0), see `r108` – `r110` in `rxn.f`
