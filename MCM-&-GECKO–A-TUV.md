@@ -7,6 +7,6 @@ to be made to couple TUV to the box model
 
 The section will be amended as needed. Currently, descriptions are available, for:
 
-- [Changes in the MCM/GECKO-A version compared to the original TUV](Changes-in-MCM-&-GECKO–A TUV)
+- [Changes in the MCM/GECKO-A version compared to the original TUV](Changes-in-MCM-&-GECKO–A-TUV)
 - [Adding reactions to TUV](Add-reactions-to-TUV)
 - [Linking TUV to DSMACC](Linking-TUV-to-DSMACC)
