@@ -9,4 +9,4 @@ The section will be amended as needed. Currently, descriptions are available, fo
 
 - [Changes in the MCM/GECKO-A version compared to the original TUV](Changes-in-MCM-&-GECKO–A-TUV)
 - [Adding reactions to TUV](Add-reactions-to-TUV)
-- [Linking TUV to DSMACC](Linking-TUV-to-DSMACC)
+- [Linking TUV to box models](Linking-TUV-to-DSMACC)
