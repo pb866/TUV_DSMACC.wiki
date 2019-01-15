@@ -21,6 +21,8 @@ routines `rxn.f` and the subroutine calls `swchem.f` as well as new files with r
 routines and function calls from the MCM/GECKO-A extension. The `Makefile` has
 been adjusted accordingly.
 
+New input files are introduced in INPUTS – `MCM4`/`TUV` for high-res. wavelength-dependent calculations. Files are identical apart from the file names to allow the comparison of the different dataset choices. `DSMACC` with low-res. wavelength-dependent calculation for box model runs. `M4.50` ... `M4.600` with  calculations for different overlying ozone columns to derive improved MCM photolysis parameterisations with a dependence on the ozone column.
+
 ## Changes to the work flow
 
 By default, TUV is now used in the non-interactive mode. You can specify the scenario
@@ -28,8 +30,9 @@ from the input file with an argument calling:
 ```bash
 ./tuv MCM4
 ```
-If no argument is passed on to TUV, `MCM4` is used by default, if `vers = 2`, `TUV`
-is used as default for `vers = 1`, otherwise `usrinp` is used.
+If no argument is passed on to TUV, `MCM4` is used by default, if `vers = 2`
+(see below), `TUV` is used as default for `vers = 1`, otherwise `usrinp` is used.  
+If you want the previous default behaviour set `intrct` to `.true.` in `TUV.f`.
 
 Log messages have been revised. Log files are now called the same as the output
 files and absorption cross section and quantum yield choices are mentioned in the
@@ -79,9 +82,9 @@ directly called after `swchem` in the main routine in `TUV.f`.
 
 - Include TUV 5.3.2 fix using `dumexp` in subroutine `qyacet` in `qys.f`
 to prevent exponent overflow in rare cases
-- Change upper boundery for quantum yield in `qyacet` in `qys.f` from `.LT. 327`
+- Change upper boundary for quantum yield in `qyacet` in `qys.f` from `.LT. 327`
   to `.LE. 327.5` as in the original publication
-  (previously, wavelength 327 was never calculated)
+  (this also fixes a previous problem that wavelength 327 was never calculated)
 - In `rdinp`, in conditions for default files 1 - 5 (` IF(inpfil(1:1) .EQ. '1') inpfil = 'defin1'`),
 remove the `(1:1)` in all statements, this allows to select the default files 1 - 5
 only, if the input is a `1` to `5` and allows other input files to start with a number.
@@ -92,15 +95,23 @@ in `IF (savfil(1:1) .EQ. '1') savfil = 'usrinp'` to allow other output files to 
 with `1`.
 - Transform `ANGCOS` in `PSNDO` in `rtrans.f` from a real to a real array of length 1 `ANGCOS(1)`
 - Remove `r106` in `rxn.f` with duplicate reaction `CH3CH2(ONO2) -> CH3CH2O + NO2`
-and merge it with reaction `C2H5ONO2 -> C2H5O + NO2` in `r141`
+  and merge it with reaction `C2H5ONO2 -> C2H5O + NO2` in `r141` (adjusted file calls in swchem)
 - A bug has been fixed in `r03` in `rxn.f`, where for option `mabs == 1`,
-cross sections were not assigned correctly due to a wrong assignment of the
-remapped ydata in `inter2` (`yg` instead of `yg1`); for `mabs == 2`, the loop
-assigning JPL94 data above 600nm has been removed as data in `yg` is not used
-elsewhere and the data has already been correctly assigned to `yg1`
+  cross sections were not assigned correctly due to a wrong assignment of the
+  remapped ydata in `inter2` (`yg` instead of `yg1`); for `mabs == 2`, the loop
+  assigning JPL94 data above 600nm has been removed as data in `yg` is not used
+  elsewhere and the data has already been correctly assigned to `yg1`
+- Correct absorption cross section of MEK. Read in 3rd column of file DATAJ1/ABS/Martinez.abs, not 2nd
 - Remove second cross section option for propionaldehye as data folder/file
-is not available in TUV source code; use second quantum yield option for
-IUPAC data rather than stopping TUV
+  is not available in TUV source code; use second quantum yield option for
+  IUPAC data rather than stopping TUV
+- in savout.f, l. 165/631 (SR outpt1/outpt2): correct outfil from character*20 to character*6
+- Remove unused variable declarations in all subroutines and functions
+- Convert tabs to spaces
+- Assign decimal points to floats in source code
+- Remove false conversion to `FLOAT` on l. 192 in grids.f (SR `gridw`)
+- Increase character length of `wlabel` in SR `gridw` in grids.f
+  to allow full display of all labels
 
 
 ## Code improvements
@@ -183,7 +194,7 @@ IUPAC data rather than stopping TUV
   - for calculation of `dsdh` from `dsj` and `dhj` in `sphers` in `sphers.f`
 - Explicit conversion to integer of `WKD( I )` for calculation of `J` in `ASYMTX` in `rtrans.f`
 - Remove conversion to `FLOAT` for index `i` in `gridw` in `grids.f` as `wn` is of type `integer`
-- In `swchem.f`, more descriptive error message, if array size of `j` is exceeded
+- In `swchem.f`, more descriptive error message, if array size of `j` (parameter `kj`) is exceeded
 - In `rxn.f`, move new formaldehyde routine `pxCH2O` next to the old routine `r10`
 - Rather than cutting IUPAC high-res. data of at 402nm, use 401nm as well; use
   `y(1)` outside the lower range when remapping data to TUV grid to make sure,
@@ -191,3 +202,14 @@ IUPAC data rather than stopping TUV
 - Use Roberts and Faher (1989) and Barnes et al. (1993) data outside valid range
   (this will produce significantly lower quantum yields than measured, but is still
   better than cross sections of 0), see `r108` – `r110` in `rxn.f`
+- Increased array sizes:
+  - `kt = 500` (maximum time/sza steps)
+  - `kj = 500` (maximum number of reactions)
+  - `kw = 1200` (maximum number of wavelength bins)
+  - Size of `jlabel` now set in params: `lcl = 50`
+- Adjustments to Makefile:
+  - Include additional routines
+  - Adjust to new folder structure
+  - new option `mcm` to allow a second executable with the name `tuvmcm`
+  to directly compare different datasets without recompilation
+  - Adjusted warning flags
