@@ -21,16 +21,16 @@ routines `rxn.f` and the subroutine calls `swchem.f` as well as new files with r
 routines and function calls from the MCM/GECKO-A extension. The `Makefile` has
 been adjusted accordingly.
 
-New input files are introduced in INPUTS – `MCM4`/`TUV` for high-res. wavelength-dependent calculations. Files are identical apart from the file names to allow the comparison of the different dataset choices. `DSMACC` with low-res. wavelength-dependent calculation for box model runs. `M4.50` ... `M4.600` with  calculations for different overlying ozone columns to derive improved MCM photolysis parameterisations with a dependence on the ozone column.
+New input files are introduced in INPUTS – `MCM`/`TUV` for high-res. wavelength-dependent calculations. Files are identical apart from the file names to allow the comparison of the different dataset choices. `DSMACC` with low-res. wavelength-dependent calculation for box model runs. `M.50` ... `M.600` with  calculations for different overlying ozone columns to derive improved MCM photolysis parameterisations with a dependence on the ozone column.
 
 ## Changes to the work flow
 
 By default, TUV is now used in the non-interactive mode. You can specify the scenario
 from the input file with an argument calling:
 ```bash
-./tuv MCM4
+./tuv MCM
 ```
-If no argument is passed on to TUV, `MCM4` is used by default, if `vers = 2`
+If no argument is passed on to TUV, `MCM` is used by default, if `vers = 2`
 (see below), `TUV` is used as default for `vers = 1`, otherwise `usrinp` is used.  
 If you want the previous default behaviour set `intrct` to `.true.` in `TUV.f`.
 
@@ -179,7 +179,7 @@ with `1`.
   default file names depend on parameter `vers` from `params`:
   - `0` – `usrinp`
   - `1` – `TUV`
-  - `2` – `MCM4`
+  - `2` – `MCM`
 - In `tuv`, call `mcmext` after `swchem` with additional reactions for MCM/GECKO-A
 - Print total number of reactions to screen in `tuv`
 - Insert explicit conversions from double to single precision using `sngl` to make developers
