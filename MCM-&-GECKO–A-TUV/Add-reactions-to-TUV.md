@@ -1,5 +1,17 @@
 # Add reactions to TUV
 
+In short, 3 steps need to be undertaken to add reactions to TUV:
+1. Add subroutines for new species or modify the subroutines for existing species. Reaction routines are in `rxn.f` for the original TUV and `rxn_[chromophore].f` for the respective chromophore classes of the MCM/GECKO-A reactions.
+2. Add subroutine calls for new rxn subroutines in `swchem` (for reactions of the original TUV) or `mcmext` (for reactions of the MCM/GECKO-A extension).
+3. Modify the TUV input files, so that the reactions are in exactly the same order as in the subroutines and the call order in `swchem`/`mcmext` is respected.
+
+If you are using TUV as part of the box model `DSMACC`, you also 
+
+4. Need to provide `.inc` files that link the TUV reaction numbers to the MCM reaction numbers.
+
+More detail about each step is found below.
+
+
 ## Folder and Data structure
 
 In the MCM/GECKO-A version of TUV, all source code has been moved to a folder `SRC`.
